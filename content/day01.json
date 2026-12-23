@@ -1,0 +1,60 @@
+{
+  "title": "नतीजे की चिंता? श्री कृष्ण का जवाब",
+  "voice": "Charon",
+  "art": "art/krishna_arjuna.jpg",
+  "hook": [
+    "नतीजे की",
+    "चिंता?",
+    "श्री कृष्ण का जवाब"
+  ],
+  "lines": [
+    {
+      "say": "क्या नतीजे की चिंता आपका चैन छीन लेती है?",
+      "show": "क्या नतीजे की चिंता आपका चैन छीन लेती है?",
+      "style": "energetic, gripping Hindi storyteller, fast pace",
+      "shloka": false
+    },
+    {
+      "say": "भगवद्गीता, अध्याय दो, श्लोक सैंतालीस में श्री कृष्ण अर्जुन से कहते हैं:",
+      "show": "भगवद्गीता अध्याय 2, श्लोक 47 में\nश्री कृष्ण अर्जुन से कहते हैं",
+      "style": "warm, deep, confident Hindi storyteller, brisk pace",
+      "shloka": false
+    },
+    {
+      "say": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।",
+      "show": "कर्मण्येवाधिकारस्ते\nमा फलेषु कदाचन।",
+      "style": "reverent, powerful Sanskrit recitation, clear pronunciation, steady pace",
+      "shloka": true
+    },
+    {
+      "say": "मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥",
+      "show": "मा कर्मफलहेतुर्भूर्मा\nते सङ्गोऽस्त्वकर्मणि॥",
+      "style": "reverent, powerful Sanskrit recitation, clear pronunciation, steady pace",
+      "shloka": true
+    },
+    {
+      "say": "अर्थात, तुम्हारा अधिकार केवल कर्म करने में है, उसके फल में कभी नहीं।",
+      "show": "अर्थात, तुम्हारा अधिकार केवल कर्म करने में है, उसके फल में कभी नहीं।",
+      "style": "warm, deep, confident Hindi storyteller, brisk pace",
+      "shloka": false
+    },
+    {
+      "say": "फल को अपने कर्म का कारण मत बनाओ, और कर्म न करने में भी आसक्त मत हो।",
+      "show": "फल को अपने कर्म का कारण मत बनाओ, और कर्म न करने में भी आसक्त मत हो।",
+      "style": "warm, deep, confident Hindi storyteller, brisk pace",
+      "shloka": false
+    },
+    {
+      "say": "लक्ष्य रखिए, पर ध्यान उस पर लगाइए जो आपके हाथ में है।",
+      "show": "लक्ष्य रखिए, पर ध्यान उस पर लगाइए जो आपके हाथ में है।",
+      "style": "warm, deep, confident Hindi storyteller, brisk pace",
+      "shloka": false
+    },
+    {
+      "say": "तो आज खुद से पूछिए: मेरा अगला कदम क्या है?",
+      "show": "तो आज खुद से पूछिए: मेरा अगला कदम क्या है?",
+      "style": "energetic, gripping Hindi storyteller, fast pace",
+      "shloka": false
+    }
+  ]
+}
