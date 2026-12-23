@@ -6,4 +6,4 @@ Makes a vertical Hindi Gita short from a file in `content/`.
 
 The `GEMINI_API_KEY` repository secret is required.
 
-Not built yet: automatic posting to YouTube and Instagram.
+**To post an approved video:** Actions > Post video > Run workflow. Enter the run number and tick the platforms. Needs the platform secrets listed in `upload.py`.

@@ -1,0 +1,98 @@
+"""Post out/video.mp4 to the chosen platforms: python upload.py content/day01.json"""
+import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+
+VIDEO = "out/video.mp4"
+FB = "https://graph.facebook.com/v25.0"
+RUPLOAD = "https://rupload.facebook.com"
+
+
+def call(url, data=None, headers=None, method=None):
+    """Make one request and return (parsed JSON or {}, response headers)."""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, data, headers or {}, method=method), timeout=600) as r:
+            body = r.read()
+            return (json.loads(body) if body else {}), r.headers
+    except urllib.error.HTTPError as e:
+        # never print the URL: it can contain a token
+        raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='replace')[:600]}") from None
+
+
+def form(**fields):
+    return urllib.parse.urlencode(fields).encode()
+
+
+def youtube(ep, video):
+    token = call("https://oauth2.googleapis.com/token", form(
+        client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
+        refresh_token=os.environ["YT_REFRESH_TOKEN"], grant_type="refresh_token"))[0]["access_token"]
+    meta = {"snippet": {"title": ep["title"][:100], "description": ep["caption"], "categoryId": "22",
+                        "defaultLanguage": "hi"},
+            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
+                       "containsSyntheticMedia": True}}
+    _, head = call("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+                   json.dumps(meta).encode(),
+                   {"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8",
+                    "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(video))})
+    result, _ = call(head["Location"], video, {"Content-Type": "video/mp4"}, "PUT")
+    return f"https://youtube.com/shorts/{result['id']}"
+
+
+def instagram(ep, video):
+    user, token = os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"]
+    box = call(f"{FB}/{user}/media", form(media_type="REELS", upload_type="resumable", caption=ep["caption"],
+                                          is_ai_generated="true", access_token=token))[0]["id"]
+    call(f"{RUPLOAD}/ig-api-upload/v25.0/{box}", video,
+         {"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(video)),
+          "Content-Type": "application/octet-stream"})
+    for _ in range(40):
+        state = call(f"{FB}/{box}?fields=status_code,status&access_token={token}")[0]
+        if state.get("status_code") == "FINISHED":
+            break
+        if state.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram rejected the video: {state.get('status')}")
+        time.sleep(15)
+    else:
+        raise RuntimeError("Instagram was still processing after 10 minutes")
+    post = call(f"{FB}/{user}/media_publish", form(creation_id=box, access_token=token))[0]["id"]
+    return f"Instagram post {post}"
+
+
+def facebook(ep, video):
+    page, token = os.environ["FB_PAGE_ID"], os.environ["FB_PAGE_TOKEN"]
+    vid = call(f"{FB}/{page}/video_reels", form(upload_phase="start", access_token=token))[0]["video_id"]
+    call(f"{RUPLOAD}/video-upload/v25.0/{vid}", video,
+         {"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(video)),
+          "Content-Type": "application/octet-stream"})
+    call(f"{FB}/{page}/video_reels", form(upload_phase="finish", video_id=vid, video_state="PUBLISHED",
+                                          description=ep["caption"], access_token=token))
+    return f"Facebook reel {vid} (processing)"
+
+
+NEEDS = {"youtube": (youtube, ["YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"]),
+         "instagram": (instagram, ["IG_USER_ID", "IG_ACCESS_TOKEN"]),
+         "facebook": (facebook, ["FB_PAGE_ID", "FB_PAGE_TOKEN"])}
+
+
+def main():
+    ep = json.load(open(sys.argv[1], encoding="utf-8"))
+    video = open(VIDEO, "rb").read()
+    wanted = [n for n in NEEDS if os.environ.get(f"POST_{n.upper()}") == "true"]
+    if not wanted:
+        raise SystemExit("No platform ticked.")
+    failed = []
+    for name in wanted:
+        post, keys = NEEDS[name]
+        missing = [k for k in keys if not os.environ.get(k)]
+        try:
+            if missing:
+                raise RuntimeError(f"add these repository secrets first: {', '.join(missing)}")
+            print(f"{name}: {post(ep, video)}", flush=True)
+        except Exception as e:  # carry on with the other platforms
+            print(f"{name} FAILED: {e}", flush=True)
+            failed.append(name)
+    if failed:
+        raise SystemExit(f"Failed: {', '.join(failed)}. Do not re-tick platforms that already posted.")
+
+
+if __name__ == "__main__":
+    main()
