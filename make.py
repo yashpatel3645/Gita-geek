@@ -24,6 +24,8 @@ def speak(text, style):
         except urllib.error.HTTPError as e:
             msg = e.read().decode(errors="replace")[:500]
             print(f"Voice request failed ({e.code}): {msg}", flush=True)
+            if "per day" in msg:
+                raise SystemExit("Today's free voice limit is used up. Run again tomorrow.")
             if e.code not in (429, 500, 502, 503, 504) or attempt == 5:
                 raise SystemExit("Could not create the voice. See the message above.")
             time.sleep(30 * (attempt + 1))
@@ -53,7 +55,9 @@ def quicken(a, speed):
 
 
 parts, spans, t = [], [], 0.0
-for line in ep["lines"]:
+for number, line in enumerate(ep["lines"]):
+    if number:
+        time.sleep(21)  # free tier allows 3 voice requests a minute
     spoken = quicken(speak(line["say"], line["style"]), 1.08 if line["shloka"] else 1.22)
     a = np.concatenate([spoken, np.zeros(int(SR * .1))])
     spans.append((t, t + len(a) / SR))
