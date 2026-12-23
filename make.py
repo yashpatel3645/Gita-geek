@@ -37,9 +37,25 @@ def speak(text, style):
     return a[max(0, loud[0] - SR // 50): loud[-1] + SR // 10]
 
 
+def quicken(a, speed):
+    """Cut long pauses to 0.16s, then speed up without changing the pitch."""
+    n = SR // 50
+    keep, quiet = [], 0
+    for i in range(0, len(a), n):
+        quiet = 0 if np.abs(a[i:i + n]).max() > 0.015 else quiet + 1
+        if quiet <= 8:
+            keep.append(a[i:i + n])
+    raw = np.concatenate(keep).astype(np.float32).tobytes()
+    fmt = ["-f", "f32le", "-ar", str(SR), "-ac", "1"]
+    out = subprocess.run(["ffmpeg", "-loglevel", "error", *fmt, "-i", "-", "-af", f"atempo={speed}", *fmt, "-"],
+                         input=raw, capture_output=True, check=True).stdout
+    return np.frombuffer(out, np.float32)
+
+
 parts, spans, t = [], [], 0.0
 for line in ep["lines"]:
-    a = np.concatenate([speak(line["say"], line["style"]), np.zeros(int(SR * .1))])
+    spoken = quicken(speak(line["say"], line["style"]), 1.08 if line["shloka"] else 1.22)
+    a = np.concatenate([spoken, np.zeros(int(SR * .1))])
     spans.append((t, t + len(a) / SR))
     parts.append(a)
     t += len(a) / SR
