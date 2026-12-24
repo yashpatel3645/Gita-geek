@@ -192,17 +192,20 @@ cards = [card(l["show"], 76 if l["shloka"] else 66, l["shloka"]) for l in ep["li
 hook = [big(ep["hook"][0], 150, (255, 255, 255)), big(ep["hook"][1], 230, (255, 214, 40)),
         big(ep["hook"][2], 92, (255, 255, 255))]
 brand = big("Gita Geek", 60, (255, 222, 150))
-art = Image.open(ep["art"]).convert("RGB")
-aw, ah = art.size
-cw = min(aw, ah * W / H)
-ch = cw * H / W
+# "art" is one picture, or a list with one picture for each line
+names = ep["art"] if isinstance(ep["art"], list) else [ep["art"]]
+pictures = {name: Image.open(name).convert("RGB") for name in set(names)}
 # zoom, centre x, centre y
 views = [(1.0, .5, .45), (1.55, .34, .30), (1.6, .66, .40), (1.2, .48, .40), (2.1, .38, .27), (1.45, .55, .38)]
+if len(names) > 1:  # tall scenes: gentle zooms so faces stay in frame
+    views = [(1.0, .5, .5), (1.25, .5, .34), (1.05, .5, .45), (1.3, .5, .38), (1.12, .5, .4), (1.2, .5, .32)]
 shots = []
 for i, (a, b) in enumerate(spans):
     mid = (a + b) / 2
-    if i == 0:
+    if i == 0 and len(names) == 1:
         shots += [(a, mid, (2.3, .38, .27)), (mid, b, (1.9, .64, .36))]
+    elif i == 0:
+        shots += [(a, mid, (1.35, .5, .34)), (mid, b, (1.0, .5, .5))]
     else:
         shots += [(a, mid, views[2 * i % 6]), (mid, b, views[(2 * i + 3) % 6])]
 
@@ -224,6 +227,10 @@ for n in range(int(T * F)):
     i = next((k for k, (a, b) in enumerate(spans) if a <= now < b), len(spans) - 1)
     a, b, (z0, cx, cy) = next((s for s in shots if s[0] <= now < s[1]), shots[-1])
     age = now - a
+    art = pictures[names[i % len(names)]]
+    aw, ah = art.size
+    cw = min(aw, ah * W / H)
+    ch = cw * H / W
     z = z0 * (1 + .09 * age / max(.1, b - a) + .12 * max(0, 1 - age / .2))
     w, h = cw / z, ch / z
     left = min(max(aw * cx - w / 2, 0), aw - w)

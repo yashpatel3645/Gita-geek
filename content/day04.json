@@ -1,7 +1,14 @@
 {
   "title": "गुस्सा आपसे क्या छीन लेता है? श्री कृष्ण का जवाब",
   "voice": "Charon",
-  "art": "art/krishna_arjuna.jpg",
+  "art": [
+    "art/scenes/07_storm.jpg",
+    "art/scenes/04_teaching.jpg",
+    "art/scenes/05_arjuna_grief.jpg",
+    "art/scenes/03_chariot.jpg",
+    "art/scenes/02_flute.jpg",
+    "art/scenes/01_portrait.jpg"
+  ],
   "hook": [
     "गुस्सा",
     "सब छीन लेगा!",
