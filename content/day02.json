@@ -1,0 +1,61 @@
+{
+  "title": "सब साथ छोड़ दें तो? श्री कृष्ण का जवाब",
+  "voice": "Charon",
+  "art": "art/krishna_arjuna.jpg",
+  "hook": [
+    "सब साथ",
+    "छोड़ दें?",
+    "श्री कृष्ण का जवाब"
+  ],
+  "lines": [
+    {
+      "say": "सब साथ छोड़ दें, तो कौन बचता है?",
+      "show": "सब साथ छोड़ दें, तो कौन बचता है?",
+      "style": "energetic, gripping Hindi storyteller, fast pace",
+      "shloka": false
+    },
+    {
+      "say": "गीता के अध्याय छह, श्लोक पाँच में श्री कृष्ण कहते हैं:",
+      "show": "भगवद्गीता अध्याय 6, श्लोक 5 में\nश्री कृष्ण कहते हैं",
+      "style": "warm, deep, confident Hindi storyteller, brisk pace",
+      "shloka": false
+    },
+    {
+      "say": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।",
+      "show": "उद्धरेदात्मनात्मानं\nनात्मानमवसादयेत्।",
+      "style": "reverent, powerful Sanskrit recitation, clear pronunciation, steady pace",
+      "shloka": true
+    },
+    {
+      "say": "आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥",
+      "show": "आत्मैव ह्यात्मनो बन्धुरात्मैव\nरिपुरात्मनः॥",
+      "style": "reverent, powerful Sanskrit recitation, clear pronunciation, steady pace",
+      "shloka": true
+    },
+    {
+      "say": "अर्थात, खुद अपने को ऊपर उठाओ, खुद को गिरने मत दो।",
+      "show": "अर्थात, खुद अपने को ऊपर उठाओ, खुद को गिरने मत दो।",
+      "style": "warm, deep, confident Hindi storyteller, brisk pace",
+      "shloka": false
+    },
+    {
+      "say": "क्योंकि आप ही अपने मित्र हैं, और आप ही अपने शत्रु।",
+      "show": "क्योंकि आप ही अपने मित्र हैं, और आप ही अपने शत्रु।",
+      "style": "warm, deep, confident Hindi storyteller, brisk pace",
+      "shloka": false
+    },
+    {
+      "say": "आज खुद से वैसे बात कीजिए, जैसे अपने सबसे अच्छे दोस्त से करते हैं।",
+      "show": "आज खुद से वैसे बात कीजिए, जैसे अपने सबसे अच्छे दोस्त से करते हैं।",
+      "style": "warm, deep, confident Hindi storyteller, brisk pace",
+      "shloka": false
+    },
+    {
+      "say": "क्या आप अपने मित्र बनेंगे? कमेंट में बताइए।",
+      "show": "क्या आप अपने मित्र बनेंगे? कमेंट में बताइए।",
+      "style": "energetic, gripping Hindi storyteller, fast pace",
+      "shloka": false
+    }
+  ],
+  "caption": "सब साथ छोड़ दें, तो कौन बचता है? 🙏\nभगवद्गीता 6.5 | क्या आप अपने मित्र बनेंगे? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #HindiMotivation #Shorts"
+}
