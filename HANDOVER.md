@@ -7,6 +7,7 @@ Hindi Bhagavad Gita shorts for YouTube, Instagram and Facebook. The owner works 
 - `post-video.yml` posts it: inputs `run_id` (of the make run), `episode`, `youtube`, `instagram`, `facebook`, `instagram_story`, `facebook_story`, `youtube_private`.
 - `make-art.yml` creates any missing scene listed in `gen_art.py` (paid, about 3p each). Ask the owner before generating more.
 - Keys are in GitHub repository secrets. Never ask for them in chat.
+- Calm picture only: slow zoom and soft cross-fades. No flashes or shake (owner asked, 24 Dec).
 
 ## Agreed rules
 - Never post without the owner's "yes" for that video. A "yes" means all five: YouTube, both Reels, both Stories.

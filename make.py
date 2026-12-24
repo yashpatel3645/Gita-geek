@@ -115,41 +115,72 @@ def quicken(a, speed):
     return np.frombuffer(out, np.float32)
 
 
-parts, spans, t = [], [], 0.0
-for line, raw in zip(ep["lines"], narrate(ep["lines"])):
-    spoken = quicken(raw, 1.08 if line["shloka"] else 1.1)
-    a = np.concatenate([spoken, np.zeros(int(SR * .18))])
-    spans.append((t, t + len(a) / SR))
-    parts.append(a)
-    t += len(a) / SR
-voice = np.concatenate(parts + [np.zeros(SR // 2)])
-voice = voice / np.abs(voice).max() * .85
-T = len(voice) / SR
+def reuse(video):
+    """Keep the sound of an already approved video and read its line timings from its cuts (no voice requests)."""
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-vn", "-ac", "1", "out/audio.wav"], check=True)
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", video, "-vf", "scale=54:96", "-pix_fmt", "gray",
+                          "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+    light = np.frombuffer(raw, np.uint8).reshape(-1, 96 * 54).mean(1)
+    cuts = [n / F for n in range(3, len(light)) if light[n] - light[n - 1] > 5]
+    # The old style flashed at the start and middle of every line, so each line ends at 2 * middle - start.
+    # A flash can be hidden by a change to a darker picture; the middle cuts give its place.
+    starts, k = [0.0], 0
+    for _ in ep["lines"]:
+        if k >= len(cuts):
+            raise SystemExit(f"Could not read the timings from {len(cuts)} cuts")
+        end = 2 * cuts[k] - starts[-1]
+        k += 1
+        if k < len(cuts) and abs(cuts[k] - end) < .15:
+            end, k = cuts[k], k + 1
+        starts.append(end)
+    end = starts.pop()
+    if k != len(cuts) or abs(end + .5 - len(light) / F) > .4:
+        raise SystemExit(f"Timings do not add up: ends at {end:.2f}, video is {len(light) / F:.2f}")
+    print("line starts", [round(x, 2) for x in starts], "end", round(end, 2))
+    return list(zip(starts, starts[1:] + [end])), len(light) / F
 
-# original background tone, booms and whooshes (no copyrighted music)
-x = np.arange(len(voice)) / SR
-bed = sum(np.sin(2 * np.pi * f * x) * g for f, g in [(130.8, 1), (196, .6), (261.6, .4)]) * .014
-rng = np.random.default_rng(1)
+
+def soundtrack():
+    """Voice plus original background sound, written to out/audio.wav."""
+    parts, spans, t = [], [], 0.0
+    for line, raw in zip(ep["lines"], narrate(ep["lines"])):
+        spoken = quicken(raw, 1.08 if line["shloka"] else 1.1)
+        a = np.concatenate([spoken, np.zeros(int(SR * .18))])
+        spans.append((t, t + len(a) / SR))
+        parts.append(a)
+        t += len(a) / SR
+    voice = np.concatenate(parts + [np.zeros(SR // 2)])
+    voice = voice / np.abs(voice).max() * .85
+    T = len(voice) / SR
+
+    # original background tone, booms and whooshes (no copyrighted music)
+    x = np.arange(len(voice)) / SR
+    bed = sum(np.sin(2 * np.pi * f * x) * g for f, g in [(130.8, 1), (196, .6), (261.6, .4)]) * .014
+    rng = np.random.default_rng(1)
 
 
-def add(at, sig):
-    i = int(at * SR)
-    j = min(len(bed), i + len(sig))
-    bed[i:j] += sig[:j - i]
+    def add(at, sig):
+        i = int(at * SR)
+        j = min(len(bed), i + len(sig))
+        bed[i:j] += sig[:j - i]
 
 
-k = np.arange(SR // 2) / SR
-boom = np.sin(2 * np.pi * (45 * k + 6 * (1 - np.exp(-k * 18)))) * np.exp(-k * 7)
-add(0, boom * .55)
-ramp = np.arange(SR // 4) / (SR // 4)
-for a, _ in spans[1:]:
-    add(max(0, a - .2), rng.standard_normal(len(ramp)) * ramp ** 3 * .07)
-    add(a, boom * .22)
-with wave.open("out/audio.wav", "wb") as w:
-    w.setnchannels(1)
-    w.setsampwidth(2)
-    w.setframerate(SR)
-    w.writeframes((np.clip(voice + bed, -1, 1) * 32767).astype(np.int16).tobytes())
+    k = np.arange(SR // 2) / SR
+    boom = np.sin(2 * np.pi * (45 * k + 6 * (1 - np.exp(-k * 18)))) * np.exp(-k * 7)
+    add(0, boom * .55)
+    ramp = np.arange(SR // 4) / (SR // 4)
+    for a, _ in spans[1:]:
+        add(max(0, a - .2), rng.standard_normal(len(ramp)) * ramp ** 3 * .07)
+        add(a, boom * .22)
+    with wave.open("out/audio.wav", "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes((np.clip(voice + bed, -1, 1) * 32767).astype(np.int16).tobytes())
+    return spans, T
+
+
+spans, T = reuse(os.environ["REUSE"]) if os.environ.get("REUSE") else soundtrack()
 
 
 def font(size):
@@ -195,25 +226,32 @@ brand = big("Gita Geek", 60, (255, 222, 150))
 # "art" is one picture, or a list with one picture for each line
 names = ep["art"] if isinstance(ep["art"], list) else [ep["art"]]
 pictures = {name: Image.open(name).convert("RGB") for name in set(names)}
-# zoom, centre x, centre y
-views = [(1.0, .5, .45), (1.55, .34, .30), (1.6, .66, .40), (1.2, .48, .40), (2.1, .38, .27), (1.45, .55, .38)]
-if len(names) > 1:  # tall scenes: gentle zooms so faces stay in frame
-    views = [(1.0, .5, .5), (1.25, .5, .34), (1.05, .5, .45), (1.3, .5, .38), (1.12, .5, .4), (1.2, .5, .32)]
-shots = []
-for i, (a, b) in enumerate(spans):
-    mid = (a + b) / 2
-    if i == 0 and len(names) == 1:
-        shots += [(a, mid, (2.3, .38, .27)), (mid, b, (1.9, .64, .36))]
-    elif i == 0:
-        shots += [(a, mid, (1.35, .5, .34)), (mid, b, (1.0, .5, .5))]
-    else:
-        shots += [(a, mid, views[2 * i % 6]), (mid, b, views[(2 * i + 3) % 6])]
+# zoom at start, zoom at end, centre x, centre y
+views = [(1.0, 1.09, .5, .45), (1.14, 1.04, .5, .38), (1.02, 1.12, .5, .40), (1.16, 1.06, .5, .36)]
+FADE = .6
+
+
+def scene(i, now):
+    """The picture for line i at this moment, slowly zooming."""
+    a, b = spans[i]
+    z0, z1, cx, cy = views[i % len(views)]
+    p = min(max((now - a + FADE / 2) / (b - a + FADE), 0), 1)
+    z = z0 + (z1 - z0) * p
+    art = pictures[names[i % len(names)]]
+    aw, ah = art.size
+    cw = min(aw, ah * W / H)
+    w, h = cw / z, cw * H / W / z
+    left = min(max(aw * cx - w / 2, 0), aw - w)
+    top = min(max(ah * cy - h / 2, 0), ah - h)
+    return art.resize((W, H), Image.BICUBIC, box=(left, top, left + w, top + h)).convert("RGBA")
 
 
 def paste(im, layer, y, age):
-    s = 1 + .35 * max(0, 1 - age / .18)  # pop in
-    if s > 1:
-        layer = layer.resize((int(W * s), int(layer.height * s)), Image.BILINEAR)
+    """Fade the words in gently."""
+    k = min(max(age / .35, 0), 1)
+    if k < 1:
+        layer = layer.copy()
+        layer.putalpha(layer.getchannel("A").point(lambda v: int(v * k)))
     im.paste(layer, ((W - layer.width) // 2, y - layer.height // 2), layer)
 
 
@@ -225,30 +263,19 @@ p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 for n in range(int(T * F)):
     now = n / F
     i = next((k for k, (a, b) in enumerate(spans) if a <= now < b), len(spans) - 1)
-    a, b, (z0, cx, cy) = next((s for s in shots if s[0] <= now < s[1]), shots[-1])
-    age = now - a
-    art = pictures[names[i % len(names)]]
-    aw, ah = art.size
-    cw = min(aw, ah * W / H)
-    ch = cw * H / W
-    z = z0 * (1 + .09 * age / max(.1, b - a) + .12 * max(0, 1 - age / .2))
-    w, h = cw / z, ch / z
-    left = min(max(aw * cx - w / 2, 0), aw - w)
-    top = min(max(ah * cy - h / 2, 0), ah - h)
-    if now < .45:  # opening shake
-        left = min(max(left + 14 * math.sin(now * 70) * (1 - now / .45), 0), aw - w)
-    im = art.resize((W, H), Image.BILINEAR, box=(left, top, left + w, top + h)).convert("RGBA")
+    a, b = spans[i]
+    im = scene(i, now)
+    if i and now - a < FADE / 2:  # cross-fade with the picture before
+        im = Image.blend(scene(i - 1, now), im, .5 + (now - a) / FADE)
+    elif i < len(spans) - 1 and b - now < FADE / 2:
+        im = Image.blend(im, scene(i + 1, now), .5 - (b - now) / FADE)
     if i == 0:
         paste(im, hook[0], 1200, 1)
-        paste(im, hook[1], 1425, now)
-        if now > spans[0][1] / 2:
-            paste(im, hook[2], 1640, now - spans[0][1] / 2)
+        paste(im, hook[1], 1425, 1)
+        paste(im, hook[2], 1640, now - b / 2)
     else:
         paste(im, brand, 140, 1)
-        paste(im, cards[i], 1400, now - spans[i][0])
-    flash = max(0, 1 - age / .12) if now > .1 else 0
-    if flash:
-        im = Image.blend(im, Image.new("RGBA", (W, H), (255, 230, 180, 255)), .45 * flash)
+        paste(im, cards[i], 1400, now - a)
     ImageDraw.Draw(im).rectangle((0, H - 14, W * now / T, H), fill=(255, 200, 40))
     p.stdin.write(im.convert("RGB").tobytes())
 p.stdin.close()
