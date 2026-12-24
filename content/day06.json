@@ -1,0 +1,75 @@
+{
+  "title": "क्या आत्मा कभी मरती है? श्री कृष्ण का जवाब",
+  "voice": "Charon",
+  "art": [
+    "art/scenes/05_arjuna_grief.jpg",
+    "art/scenes/04_teaching.jpg",
+    "art/scenes/03_chariot.jpg",
+    "art/scenes/07_storm.jpg",
+    "art/scenes/08_vishvarupa.jpg",
+    "art/scenes/01_portrait.jpg"
+  ],
+  "hook": [
+    "आत्मा",
+    "कभी मरती है?",
+    "श्री कृष्ण का जवाब"
+  ],
+  "lines": [
+    {
+      "say": "जिसे आप खोने से डरते हैं, क्या वह सच में मिट सकता है?",
+      "show": "जिसे आप खोने से डरते हैं, क्या वह सच में मिट सकता है?",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "गीता में श्री कृष्ण आत्मा का रहस्य बताते हैं:",
+      "show": "भगवद्गीता अध्याय 2, श्लोक 23\nआत्मा का रहस्य",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "आत्मा को कोई शस्त्र काट नहीं सकता, और आग जला नहीं सकती।",
+      "show": "आत्मा को कोई शस्त्र काट नहीं सकता, और आग जला नहीं सकती।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "पानी उसे भिगो नहीं सकता, और हवा सुखा नहीं सकती।",
+      "show": "पानी उसे भिगो नहीं सकता, और हवा सुखा नहीं सकती।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "शरीर बदलता है, पर आत्मा अमर रहती है।",
+      "show": "शरीर बदलता है, पर आत्मा अमर रहती है।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "क्या यह बात आपको हिम्मत देती है? कमेंट में बताइए।",
+      "show": "क्या यह बात आपको हिम्मत देती है? कमेंट में बताइए।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    }
+  ],
+  "caption": "क्या आत्मा कभी मरती है? श्री कृष्ण का जवाब 🙏\nभगवद्गीता 2.23 | क्या यह बात आपको हिम्मत देती है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Atma #Shorts",
+  "tags": [
+    "Bhagavad Gita",
+    "Gita",
+    "Krishna",
+    "Shri Krishna",
+    "Gita Gyan",
+    "Krishna Motivation",
+    "Hindi Motivation",
+    "भगवद्गीता",
+    "श्री कृष्ण",
+    "गीता ज्ञान",
+    "Gita Geek",
+    "Shorts",
+    "Atma",
+    "Soul",
+    "Gita 2.23",
+    "आत्मा",
+    "अमर आत्मा"
+  ]
+}

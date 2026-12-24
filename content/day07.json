@@ -1,0 +1,75 @@
+{
+  "title": "सच्ची दोस्ती क्या होती है? कृष्ण और सुदामा",
+  "voice": "Charon",
+  "art": [
+    "art/scenes/01_portrait.jpg",
+    "art/scenes/02_flute.jpg",
+    "art/scenes/07_storm.jpg",
+    "art/scenes/01_portrait.jpg",
+    "art/scenes/02_flute.jpg",
+    "art/scenes/01_portrait.jpg"
+  ],
+  "hook": [
+    "सच्ची दोस्ती",
+    "ऐसी होती है!",
+    "कृष्ण और सुदामा"
+  ],
+  "lines": [
+    {
+      "say": "क्या आपका कोई दोस्त है, जो आपकी हालत देखकर बदलता नहीं?",
+      "show": "क्या आपका कोई दोस्त है, जो आपकी हालत देखकर बदलता नहीं?",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "श्रीमद्भागवत पुराण में सुदामा की कथा आती है।",
+      "show": "श्रीमद्भागवत पुराण, स्कंध 10\nकृष्ण और सुदामा",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "गरीब सुदामा, भेंट में बस थोड़े से चिवड़े लेकर द्वारका पहुँचे।",
+      "show": "गरीब सुदामा, भेंट में बस थोड़े से चिवड़े लेकर द्वारका पहुँचे।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "श्री कृष्ण ने उन्हें गले लगाया, और वही चिवड़े प्रेम से खाए।",
+      "show": "श्री कृष्ण ने उन्हें गले लगाया, और वही चिवड़े प्रेम से खाए।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "सच्चा दोस्त हैसियत नहीं, दिल देखता है।",
+      "show": "सच्चा दोस्त हैसियत नहीं, दिल देखता है।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "आपका सुदामा कौन है? उसे यह वीडियो भेजिए।",
+      "show": "आपका सुदामा कौन है? उसे यह वीडियो भेजिए।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    }
+  ],
+  "caption": "सच्ची दोस्ती क्या होती है? कृष्ण और सुदामा 🙏\nश्रीमद्भागवत पुराण 10.80-81 | आपका सुदामा कौन है? उसे यह वीडियो भेजिए।\n#BhagavadGita #Krishna #GitaGeek #Friendship #Shorts",
+  "tags": [
+    "Bhagavad Gita",
+    "Gita",
+    "Krishna",
+    "Shri Krishna",
+    "Gita Gyan",
+    "Krishna Motivation",
+    "Hindi Motivation",
+    "भगवद्गीता",
+    "श्री कृष्ण",
+    "गीता ज्ञान",
+    "Gita Geek",
+    "Shorts",
+    "Sudama",
+    "Krishna Sudama",
+    "Friendship",
+    "सुदामा",
+    "दोस्ती"
+  ]
+}

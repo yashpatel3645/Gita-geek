@@ -1,0 +1,75 @@
+{
+  "title": "सब्र टूट रहा है? श्री कृष्ण की सीख",
+  "voice": "Charon",
+  "art": [
+    "art/scenes/05_arjuna_grief.jpg",
+    "art/scenes/04_teaching.jpg",
+    "art/scenes/07_storm.jpg",
+    "art/scenes/02_flute.jpg",
+    "art/scenes/06_arjuna_rises.jpg",
+    "art/scenes/01_portrait.jpg"
+  ],
+  "hook": [
+    "सब्र",
+    "टूट रहा है?",
+    "श्री कृष्ण की सीख"
+  ],
+  "lines": [
+    {
+      "say": "जब हालात बदल ही न रहे हों, तो क्या करें?",
+      "show": "जब हालात बदल ही न रहे हों, तो क्या करें?",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "गीता में श्री कृष्ण अर्जुन से कहते हैं:",
+      "show": "भगवद्गीता अध्याय 2, श्लोक 14\nश्री कृष्ण कहते हैं",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "सुख और दुख, सर्दी और गर्मी की तरह आते हैं और चले जाते हैं।",
+      "show": "सुख और दुख, सर्दी और गर्मी की तरह आते हैं और चले जाते हैं।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "ये हमेशा नहीं रहते, इसलिए इन्हें धैर्य से सहना सीखो।",
+      "show": "ये हमेशा नहीं रहते, इसलिए इन्हें धैर्य से सहना सीखो।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "आज का बुरा समय, आपकी पूरी कहानी नहीं है।",
+      "show": "आज का बुरा समय, आपकी पूरी कहानी नहीं है।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "आप किस बात का इंतज़ार कर रहे हैं? कमेंट में बताइए।",
+      "show": "आप किस बात का इंतज़ार कर रहे हैं? कमेंट में बताइए।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    }
+  ],
+  "caption": "सब्र टूट रहा है? श्री कृष्ण की सीख 🙏\nभगवद्गीता 2.14 | आप किस बात का इंतज़ार कर रहे हैं? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Patience #Shorts",
+  "tags": [
+    "Bhagavad Gita",
+    "Gita",
+    "Krishna",
+    "Shri Krishna",
+    "Gita Gyan",
+    "Krishna Motivation",
+    "Hindi Motivation",
+    "भगवद्गीता",
+    "श्री कृष्ण",
+    "गीता ज्ञान",
+    "Gita Geek",
+    "Shorts",
+    "Patience",
+    "Dhairya",
+    "Gita 2.14",
+    "धैर्य",
+    "सब्र"
+  ]
+}

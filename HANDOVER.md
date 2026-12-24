@@ -19,7 +19,7 @@ Hindi Bhagavad Gita shorts for YouTube, Instagram and Facebook. The owner works 
 
 ## Status, 24 Dec 2026
 - Day 1, 2 and 3 posted. Day 4 approved for 3:30pm on 24 Dec (make run 51604373395); check the Post video runs before assuming.
-- Next: Day 5. Topic calendar: 5 patience, 6 the soul never dies, 7 Sudama and Krishna (Bhagavata Purana, not the Gita: label it so),
+- Days 5-7 are written in content/. Day 7 (Sudama) has no Sudama picture yet. Next after Day 5: Topic calendar: 5 patience, 6 the soul never dies, 7 Sudama and Krishna (Bhagavata Purana, not the Gita: label it so),
   8 stop worrying, 9 true success, 10 conquering the mind, 11 Krishna's biggest lesson, 12 stop comparing, 13 ego, 14 joy and sorrow.
 - Not done yet: daily scheduled routine, weekly long video, daily and weekly reports.
 - Unconfirmed: whether people outside the owner's account can see Facebook posts (Meta app is unpublished).
