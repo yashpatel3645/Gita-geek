@@ -117,8 +117,8 @@ def quicken(a, speed):
 
 parts, spans, t = [], [], 0.0
 for line, raw in zip(ep["lines"], narrate(ep["lines"])):
-    spoken = quicken(raw, 1.08 if line["shloka"] else 1.22)
-    a = np.concatenate([spoken, np.zeros(int(SR * .1))])
+    spoken = quicken(raw, 1.08 if line["shloka"] else 1.1)
+    a = np.concatenate([spoken, np.zeros(int(SR * .18))])
     spans.append((t, t + len(a) / SR))
     parts.append(a)
     t += len(a) / SR
