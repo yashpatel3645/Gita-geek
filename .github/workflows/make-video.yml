@@ -7,7 +7,7 @@ on:
         default: day01
         required: true
 permissions:
-  contents: read
+  contents: write
 jobs:
   video:
     runs-on: ubuntu-latest
@@ -27,3 +27,13 @@ jobs:
         with:
           name: gita-geek-${{ inputs.episode }}
           path: out/video.mp4
+      - name: Copy the video to the preview branch so it can be watched
+        run: |
+          mkdir /tmp/p && cp out/video.mp4 "/tmp/p/${EPISODE}.mp4" && cd /tmp/p
+          git init -q -b preview
+          git add .
+          git -c user.name=gita-geek -c user.email=actions@users.noreply.github.com commit -qm "Preview ${EPISODE}"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" preview
+        env:
+          EPISODE: ${{ inputs.episode }}
+          GH_TOKEN: ${{ github.token }}
