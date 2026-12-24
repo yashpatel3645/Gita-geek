@@ -4,7 +4,11 @@ on:
     inputs:
       run_id:
         description: Run number of the video you approved (from its page address)
-        required: true
+        required: false
+      video_file:
+        description: Or a video saved in the repository, e.g. ready/day01.mp4
+        required: false
+      youtube_private: {type: boolean, default: false}
       episode:
         description: Episode file name
         default: day01
@@ -21,7 +25,12 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - if: inputs.video_file != ''
+        run: mkdir -p out && cp "$FILE" out/video.mp4
+        env:
+          FILE: ${{ inputs.video_file }}
+      - if: inputs.video_file == ''
+        uses: actions/download-artifact@v4
         with:
           name: gita-geek-${{ inputs.episode }}
           path: out
@@ -30,6 +39,7 @@ jobs:
       - run: python3 upload.py "content/${EPISODE}.json"
         env:
           EPISODE: ${{ inputs.episode }}
+          YT_PRIVACY: ${{ inputs.youtube_private && 'private' || 'public' }}
           POST_YOUTUBE: ${{ inputs.youtube }}
           POST_INSTAGRAM: ${{ inputs.instagram }}
           POST_FACEBOOK: ${{ inputs.facebook }}

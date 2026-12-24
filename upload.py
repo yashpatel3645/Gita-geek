@@ -27,14 +27,16 @@ def youtube(ep, video):
         refresh_token=os.environ["YT_REFRESH_TOKEN"], grant_type="refresh_token"))[0]["access_token"]
     meta = {"snippet": {"title": ep["title"][:100], "description": ep["caption"], "categoryId": "22",
                         "defaultLanguage": "hi"},
-            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
+            "status": {"privacyStatus": os.environ.get("YT_PRIVACY") or "public", "selfDeclaredMadeForKids": False,
                        "containsSyntheticMedia": True}}
     _, head = call("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                    json.dumps(meta).encode(),
                    {"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8",
                     "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(video))})
     result, _ = call(head["Location"], video, {"Content-Type": "video/mp4"}, "PUT")
-    return f"https://youtube.com/shorts/{result['id']}"
+    info = result.get("snippet", {})
+    return (f"https://youtube.com/shorts/{result['id']} | channel: {info.get('channelTitle')} "
+            f"({info.get('channelId')}) | {result.get('status', {}).get('privacyStatus')}")
 
 
 def instagram(ep, video):
