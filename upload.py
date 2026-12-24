@@ -2,6 +2,7 @@
 import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 VIDEO = "out/video.mp4"
+STORY = "out/story.mp4"  # made by story.py
 FB = "https://graph.facebook.com/v25.0"
 RUPLOAD = "https://rupload.facebook.com"
 
@@ -39,9 +40,14 @@ def youtube(ep, video):
             f"({info.get('channelId')}) | {result.get('status', {}).get('privacyStatus')}")
 
 
-def instagram(ep, video):
+def reel_caption(ep):
+    return ep["caption"].replace("#Shorts", "#Reels")
+
+
+def instagram(ep, video, story=False):
     user, token = os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"]
-    box = call(f"{FB}/{user}/media", form(media_type="REELS", upload_type="resumable", caption=ep["caption"],
+    fields = {"media_type": "STORIES"} if story else {"media_type": "REELS", "caption": reel_caption(ep)}
+    box = call(f"{FB}/{user}/media", form(**fields, upload_type="resumable",
                                           is_ai_generated="true", access_token=token))[0]["id"]
     call(f"{RUPLOAD}/ig-api-upload/v25.0/{box}", video,
          {"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(video)),
@@ -56,7 +62,7 @@ def instagram(ep, video):
     else:
         raise RuntimeError("Instagram was still processing after 10 minutes")
     post = call(f"{FB}/{user}/media_publish", form(creation_id=box, access_token=token))[0]["id"]
-    return f"Instagram post {post}"
+    return f"Instagram {'story' if story else 'post'} {post}"
 
 
 def facebook(ep, video):
@@ -66,13 +72,32 @@ def facebook(ep, video):
          {"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(video)),
           "Content-Type": "application/octet-stream"})
     call(f"{FB}/{page}/video_reels", form(upload_phase="finish", video_id=vid, video_state="PUBLISHED",
-                                          description=ep["caption"], access_token=token))
+                                          description=reel_caption(ep), access_token=token))
     return f"Facebook reel {vid} (processing)"
+
+
+def instagram_story(ep, video):
+    return instagram(ep, video, story=True)
+
+
+def facebook_story(ep, video):
+    page, token = os.environ["FB_PAGE_ID"], os.environ["FB_PAGE_TOKEN"]
+    start = call(f"{FB}/{page}/video_stories", form(upload_phase="start", access_token=token))[0]
+    if not start["upload_url"].startswith(RUPLOAD + "/"):
+        raise RuntimeError("unexpected upload address from Facebook")
+    call(start["upload_url"], video,
+         {"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(video)),
+          "Content-Type": "application/octet-stream"})
+    done = call(f"{FB}/{page}/video_stories", form(upload_phase="finish", video_id=start["video_id"],
+                                                   access_token=token))[0]
+    return f"Facebook story {done.get('post_id')}"
 
 
 NEEDS = {"youtube": (youtube, ["YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"]),
          "instagram": (instagram, ["IG_USER_ID", "IG_ACCESS_TOKEN"]),
-         "facebook": (facebook, ["FB_PAGE_ID", "FB_PAGE_TOKEN"])}
+         "facebook": (facebook, ["FB_PAGE_ID", "FB_PAGE_TOKEN"]),
+         "instagram_story": (instagram_story, ["IG_USER_ID", "IG_ACCESS_TOKEN"]),
+         "facebook_story": (facebook_story, ["FB_PAGE_ID", "FB_PAGE_TOKEN"])}
 
 
 def main():
@@ -88,7 +113,8 @@ def main():
         try:
             if missing:
                 raise RuntimeError(f"add these repository secrets first: {', '.join(missing)}")
-            print(f"{name}: {post(ep, video)}", flush=True)
+            media = open(STORY, "rb").read() if name.endswith("_story") else video
+            print(f"{name}: {post(ep, media)}", flush=True)
         except Exception as e:  # carry on with the other platforms
             print(f"{name} FAILED: {e}", flush=True)
             failed.append(name)

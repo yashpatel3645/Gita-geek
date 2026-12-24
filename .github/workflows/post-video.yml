@@ -16,6 +16,8 @@ on:
       youtube: {type: boolean, default: false}
       instagram: {type: boolean, default: false}
       facebook: {type: boolean, default: false}
+      instagram_story: {type: boolean, default: false}
+      facebook_story: {type: boolean, default: false}
 permissions:
   contents: read
   actions: read
@@ -36,6 +38,8 @@ jobs:
           path: out
           run-id: ${{ inputs.run_id }}
           github-token: ${{ github.token }}
+      - if: inputs.instagram_story || inputs.facebook_story
+        run: (command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)) && python3 story.py
       - run: python3 upload.py "content/${EPISODE}.json"
         env:
           EPISODE: ${{ inputs.episode }}
@@ -43,6 +47,8 @@ jobs:
           POST_YOUTUBE: ${{ inputs.youtube }}
           POST_INSTAGRAM: ${{ inputs.instagram }}
           POST_FACEBOOK: ${{ inputs.facebook }}
+          POST_INSTAGRAM_STORY: ${{ inputs.instagram_story }}
+          POST_FACEBOOK_STORY: ${{ inputs.facebook_story }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
