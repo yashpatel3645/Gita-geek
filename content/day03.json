@@ -1,0 +1,80 @@
+{
+  "title": "हिम्मत टूट गई? श्री कृष्ण का जवाब",
+  "voice": "Charon",
+  "art": "art/krishna_arjuna.jpg",
+  "hook": [
+    "हिम्मत",
+    "टूट गई?",
+    "श्री कृष्ण का जवाब"
+  ],
+  "lines": [
+    {
+      "say": "जब हिम्मत टूट जाए, तो क्या करें?",
+      "show": "जब हिम्मत टूट जाए, तो क्या करें?",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "कुरुक्षेत्र में अर्जुन के हाथ काँपने लगे। तब गीता के अध्याय दो, श्लोक तीन में श्री कृष्ण कहते हैं:",
+      "show": "कुरुक्षेत्र में अर्जुन घबरा गए\nभगवद्गीता अध्याय 2, श्लोक 3",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते।",
+      "show": "क्लैब्यं मा स्म गमः पार्थ\nनैतत्त्वय्युपपद्यते।",
+      "style": "gripping Hindi storyteller",
+      "shloka": true
+    },
+    {
+      "say": "क्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप॥",
+      "show": "क्षुद्रं हृदयदौर्बल्यं\nत्यक्त्वोत्तिष्ठ परन्तप॥",
+      "style": "gripping Hindi storyteller",
+      "shloka": true
+    },
+    {
+      "say": "अर्थात, हे पार्थ, कायरता मत अपनाओ, यह तुम्हें शोभा नहीं देती।",
+      "show": "अर्थात, हे पार्थ, कायरता मत अपनाओ, यह तुम्हें शोभा नहीं देती।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "मन की इस छोटी सी कमज़ोरी को छोड़ो, और उठ खड़े हो।",
+      "show": "मन की इस छोटी सी कमज़ोरी को छोड़ो, और उठ खड़े हो।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "डर लगना स्वाभाविक है, पर डर के आगे रुक जाना ज़रूरी नहीं।",
+      "show": "डर लगना स्वाभाविक है, पर डर के आगे रुक जाना ज़रूरी नहीं।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "आप आज किस डर का सामना करेंगे? कमेंट में बताइए।",
+      "show": "आप आज किस डर का सामना करेंगे? कमेंट में बताइए।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    }
+  ],
+  "caption": "हिम्मत टूट गई? श्री कृष्ण का जवाब 🙏\nभगवद्गीता 2.3 | आप आज किस डर का सामना करेंगे? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #HindiMotivation #Shorts",
+  "tags": [
+    "Bhagavad Gita",
+    "Gita",
+    "Krishna",
+    "Shri Krishna",
+    "Gita Gyan",
+    "Krishna Motivation",
+    "Hindi Motivation",
+    "भगवद्गीता",
+    "श्री कृष्ण",
+    "गीता ज्ञान",
+    "Gita Geek",
+    "Shorts",
+    "Arjuna",
+    "Krishna Arjun",
+    "Gita 2.3",
+    "Himmat",
+    "हिम्मत"
+  ]
+}

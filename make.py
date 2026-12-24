@@ -35,8 +35,69 @@ def speak(text, style):
         rate = w.getframerate()
         a = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768
     a = np.interp(np.arange(0, len(a), rate / SR), np.arange(len(a)), a)
-    loud = np.flatnonzero(np.abs(a) > 0.015)  # trim silence at both ends
+    return trim(a)
+
+
+def trim(a):
+    """Cut the silence at both ends."""
+    loud = np.flatnonzero(np.abs(a) > 0.015)
     return a[max(0, loud[0] - SR // 50): loud[-1] + SR // 10]
+
+
+def split(a, texts):
+    """Cut one recording back into its lines, at the pauses that best fit each line's length."""
+    if len(texts) == 1:
+        return [a]
+    n = SR // 100
+    quiet = [np.abs(a[i:i + n]).max() <= 0.015 for i in range(0, len(a), n)]
+    gaps, start = [], None  # (middle sample, length in seconds)
+    for i, q in enumerate(quiet + [False]):
+        if q and start is None:
+            start = i
+        elif not q and start is not None:
+            if i - start >= 15:
+                gaps.append(((start + i) // 2 * n, (i - start) / 100))
+            start = None
+    size = np.array([len(t) for t in texts], float)
+    want = np.cumsum(size / size.sum() * len(a))[:-1]
+    # choose one pause per line break, in order: long pauses near the expected place score best
+    best = {-1: (0.0, [])}
+    for target in want:
+        nxt = {}
+        for g, (pos, secs) in enumerate(gaps):
+            prior = [v for k, v in best.items() if k < g]
+            if prior:
+                score, path = max(prior, key=lambda v: v[0])
+                nxt[g] = (score + 2 * min(secs, 1.5) - abs(pos - target) / SR, path + [pos])
+        best = nxt
+        if not best:
+            raise SystemExit("Could not find the pauses between lines in the voice recording.")
+    edges = [0] + max(best.values(), key=lambda v: v[0])[1] + [len(a)]
+    pieces = [trim(a[i:j]) for i, j in zip(edges, edges[1:])]
+    for text, piece in zip(texts, pieces):
+        if not .03 < len(piece) / SR / len(text) < .25:  # seconds per character
+            raise SystemExit(f"The voice recording did not split cleanly at: {text}")
+    return pieces
+
+
+def narrate(lines):
+    """One voice request for the Hindi lines and one for the shloka, to fit the free daily limit."""
+    styles = {False: "gripping, warm, confident Hindi storyteller, brisk and energetic",
+              True: "reverent, powerful Sanskrit recitation, clear pronunciation, steady pace"}
+    spoken = [None] * len(lines)
+    asked = False
+    for shloka, style in styles.items():
+        which = [i for i, l in enumerate(lines) if l["shloka"] == shloka]
+        if not which:
+            continue
+        if asked:
+            time.sleep(21)  # free tier allows 3 voice requests a minute
+        asked = True
+        texts = [lines[i]["say"] for i in which]
+        audio = speak("\n\n".join(texts), style + ". Pause for one full second between paragraphs")
+        for i, piece in zip(which, split(audio, texts)):
+            spoken[i] = piece
+    return spoken
 
 
 def quicken(a, speed):
@@ -55,10 +116,8 @@ def quicken(a, speed):
 
 
 parts, spans, t = [], [], 0.0
-for number, line in enumerate(ep["lines"]):
-    if number:
-        time.sleep(21)  # free tier allows 3 voice requests a minute
-    spoken = quicken(speak(line["say"], line["style"]), 1.08 if line["shloka"] else 1.22)
+for line, raw in zip(ep["lines"], narrate(ep["lines"])):
+    spoken = quicken(raw, 1.08 if line["shloka"] else 1.22)
     a = np.concatenate([spoken, np.zeros(int(SR * .1))])
     spans.append((t, t + len(a) / SR))
     parts.append(a)
