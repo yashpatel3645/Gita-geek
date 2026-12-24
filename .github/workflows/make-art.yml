@@ -1,0 +1,23 @@
+name: Make art
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  art:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 gen_art.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Save new pictures to the art branch
+        if: always()
+        run: |
+          test -d art/scenes || exit 0
+          mkdir /tmp/a && cp art/scenes/*.jpg /tmp/a/ && cd /tmp/a
+          git init -q -b art && git add .
+          git -c user.name=gita-geek -c user.email=actions@users.noreply.github.com commit -qm "New scenes"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" art
+        env:
+          GH_TOKEN: ${{ github.token }}
