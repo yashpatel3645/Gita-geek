@@ -25,8 +25,8 @@ def youtube(ep, video):
     token = call("https://oauth2.googleapis.com/token", form(
         client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
         refresh_token=os.environ["YT_REFRESH_TOKEN"], grant_type="refresh_token"))[0]["access_token"]
-    meta = {"snippet": {"title": ep["title"][:100], "description": ep["caption"], "categoryId": "22",
-                        "defaultLanguage": "hi"},
+    meta = {"snippet": {"title": ep["title"][:100], "description": ep["caption"], "categoryId": "27",
+                        "tags": ep["tags"], "defaultLanguage": "hi", "defaultAudioLanguage": "hi"},
             "status": {"privacyStatus": os.environ.get("YT_PRIVACY") or "public", "selfDeclaredMadeForKids": False,
                        "containsSyntheticMedia": True}}
     _, head = call("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
