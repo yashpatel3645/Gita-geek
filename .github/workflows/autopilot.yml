@@ -4,9 +4,15 @@ on:
   schedule:
     - cron: "17 8 * * *"
       timezone: "Europe/London"
+    - cron: "57 8 * * *"  # backup if the one above is missed; skipped if it ran
+      timezone: "Europe/London"
     - cron: "19 13 * * *"
       timezone: "Europe/London"
+    - cron: "59 13 * * *"  # backup if the one above is missed; skipped if it ran
+      timezone: "Europe/London"
     - cron: "19 15 * * *"
+      timezone: "Europe/London"
+    - cron: "59 15 * * *"  # backup if the one above is missed; skipped if it ran
       timezone: "Europe/London"
   workflow_dispatch:
     inputs:
