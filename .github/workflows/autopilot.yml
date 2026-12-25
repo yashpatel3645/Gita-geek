@@ -1,0 +1,74 @@
+name: Autopilot
+# Makes the next episode and posts it everywhere. To stop it: Actions tab, Autopilot, "...", Disable workflow.
+on:
+  schedule:
+    - cron: "17 8 * * *"
+      timezone: "Europe/London"
+    - cron: "19 13 * * *"
+      timezone: "Europe/London"
+    - cron: "19 15 * * *"
+      timezone: "Europe/London"
+  workflow_dispatch:
+    inputs:
+      dry_run: {description: Make the video only and do not post, type: boolean, default: true}
+permissions:
+  contents: write
+concurrency:
+  group: autopilot
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Choose the next episode
+        run: |
+          # 25 Dec morning is posted by hand
+          if [ "${{ github.event_name }}" = schedule ] && [ "$(date +%s)" -lt "$(date -d '2026-12-25 11:00 UTC' +%s)" ]; then
+            echo "SKIP=yes" >> "$GITHUB_ENV"; exit 0
+          fi
+          episode="$(python3 next.py)"
+          echo "EPISODE=$episode" >> "$GITHUB_ENV"
+      - if: env.SKIP != 'yes'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: env.SKIP != 'yes'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg libraqm0 libfribidi0 && pip install -r requirements.txt
+      - name: Make the video
+        if: env.SKIP != 'yes'
+        run: python make.py "content/${EPISODE}.json" || (sleep 65 && python make.py "content/${EPISODE}.json")
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - if: env.SKIP != 'yes'
+        run: python3 story.py
+      - if: env.SKIP != 'yes'
+        uses: actions/upload-artifact@v4
+        with:
+          name: gita-geek-${{ env.EPISODE }}
+          path: out/video.mp4
+      - name: Record it first, so it can never be posted twice
+        if: env.SKIP != 'yes' && !inputs.dry_run
+        run: |
+          echo "$EPISODE" >> posted.txt
+          git -c user.name=gita-geek -c user.email=actions@users.noreply.github.com commit -qm "Posting $EPISODE" posted.txt
+          git pull -q --rebase && git push -q
+      - name: Post everywhere
+        if: env.SKIP != 'yes' && !inputs.dry_run
+        run: python3 upload.py "content/${EPISODE}.json"
+        env:
+          YT_PRIVACY: public
+          POST_YOUTUBE: "true"
+          POST_INSTAGRAM: "true"
+          POST_FACEBOOK: "true"
+          POST_INSTAGRAM_STORY: "true"
+          POST_FACEBOOK_STORY: "true"
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}

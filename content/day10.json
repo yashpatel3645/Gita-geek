@@ -1,0 +1,75 @@
+{
+  "title": "मन को कैसे जीतें? श्री कृष्ण का उपाय",
+  "voice": "Charon",
+  "art": [
+    "art/scenes/07_storm.jpg",
+    "art/scenes/04_teaching.jpg",
+    "art/scenes/05_arjuna_grief.jpg",
+    "art/scenes/02_flute.jpg",
+    "art/scenes/02_flute.jpg",
+    "art/scenes/01_portrait.jpg"
+  ],
+  "hook": [
+    "मन",
+    "नहीं मानता?",
+    "श्री कृष्ण का उपाय"
+  ],
+  "lines": [
+    {
+      "say": "आपका मन बार-बार भटक जाता है?",
+      "show": "आपका मन बार-बार भटक जाता है?",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "गीता में श्री कृष्ण कहते हैं:",
+      "show": "भगवद्गीता अध्याय 6, श्लोक 35\nमन को जीतने का उपाय",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "निस्संदेह, मन चंचल है और इसे वश में करना कठिन है।",
+      "show": "निस्संदेह, मन चंचल है और इसे वश में करना कठिन है।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "पर अभ्यास और वैराग्य से इसे वश में किया जा सकता है।",
+      "show": "पर अभ्यास और वैराग्य से इसे वश में किया जा सकता है।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "आज बस दस मिनट, बिना फ़ोन के एक काम पर ध्यान लगाइए।",
+      "show": "आज बस दस मिनट, बिना फ़ोन के एक काम पर ध्यान लगाइए।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "आपका ध्यान सबसे ज़्यादा किससे भटकता है? कमेंट में बताइए।",
+      "show": "आपका ध्यान सबसे ज़्यादा किससे भटकता है? कमेंट में बताइए।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    }
+  ],
+  "caption": "मन को कैसे जीतें? श्री कृष्ण का उपाय 🙏\nभगवद्गीता 6.35 | आपका ध्यान सबसे ज़्यादा किससे भटकता है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #MindControl #Shorts",
+  "tags": [
+    "Bhagavad Gita",
+    "Gita",
+    "Krishna",
+    "Shri Krishna",
+    "Gita Gyan",
+    "Krishna Motivation",
+    "Hindi Motivation",
+    "भगवद्गीता",
+    "श्री कृष्ण",
+    "गीता ज्ञान",
+    "Gita Geek",
+    "Shorts",
+    "Mind Control",
+    "Focus",
+    "Meditation",
+    "मन",
+    "Gita 6.35"
+  ]
+}

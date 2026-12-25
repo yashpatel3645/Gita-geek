@@ -10,17 +10,14 @@ Hindi Bhagavad Gita shorts for YouTube, Instagram and Facebook. The owner works 
 - Calm picture only: slow zoom and soft cross-fades. No flashes or shake (owner asked, 24 Dec).
 
 ## Agreed rules
-- Never post without the owner's "yes" for that video. A "yes" means all five: YouTube, both Reels, both Stories.
-- Do not repost a platform that already succeeded.
-- UK times: 8:30am, 1:30pm, 3:30pm.
-- Catchy question first, calmer voice pace, no spoken Sanskrit shloka (chapter and verse shown on screen), end with a question.
-- A different picture on each line (`art` is a list in the episode file). Pictures in `art/scenes/`, no text on them.
+- 25 Dec: the owner said no approval is needed for any video any more. `autopilot.yml` makes and posts the next unposted episode
+  (see `posted.txt`) at about 8:30am, 1:30pm and 3:30pm UK, to all five places. Never repost a platform that succeeded.
+- Catchy question first, calm voice pace, no spoken Sanskrit shloka (chapter and verse shown on screen), end with a question.
+- Calm picture only: slow zoom and soft cross-fades. No flashes or shake.
+- A different picture on each line (`art` is a list). Pictures in `art/scenes/`, no text on them. Ask before paying for new ones.
 - Good, popular tags and all details filled on every upload. References must be accurate.
 - Follow `content/day04.json` as the template.
 
-## Status, 24 Dec 2026
-- Day 1, 2 and 3 posted. Day 4 approved for 3:30pm on 24 Dec (make run 51604373395); check the Post video runs before assuming.
-- Days 5-7 are written in content/. Day 7 (Sudama) has no Sudama picture yet. Next after Day 5: Topic calendar: 5 patience, 6 the soul never dies, 7 Sudama and Krishna (Bhagavata Purana, not the Gita: label it so),
-  8 stop worrying, 9 true success, 10 conquering the mind, 11 Krishna's biggest lesson, 12 stop comparing, 13 ego, 14 joy and sorrow.
-- Not done yet: daily scheduled routine, weekly long video, daily and weekly reports.
-- Unconfirmed: whether people outside the owner's account can see Facebook posts (Meta app is unpublished).
+## Status, 25 Dec 2026
+- Days 1-5 posted by hand. Days 6-14 are queued for the autopilot, enough until the morning of 28 Dec. Write more before then.
+- Not done yet: weekly long video, daily and weekly reports. Unconfirmed: whether the public can see Facebook posts.

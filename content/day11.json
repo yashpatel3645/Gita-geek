@@ -1,0 +1,75 @@
+{
+  "title": "श्री कृष्ण की सबसे बड़ी सीख क्या है?",
+  "voice": "Charon",
+  "art": [
+    "art/scenes/05_arjuna_grief.jpg",
+    "art/scenes/08_vishvarupa.jpg",
+    "art/scenes/08_vishvarupa.jpg",
+    "art/scenes/04_teaching.jpg",
+    "art/scenes/02_flute.jpg",
+    "art/scenes/01_portrait.jpg"
+  ],
+  "hook": [
+    "श्री कृष्ण की",
+    "सबसे बड़ी सीख!",
+    "हर दुखी मन के लिए"
+  ],
+  "lines": [
+    {
+      "say": "जब कोई रास्ता न दिखे, तो किसका हाथ थामें?",
+      "show": "जब कोई रास्ता न दिखे, तो किसका हाथ थामें?",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "गीता में श्री कृष्ण कहते हैं:",
+      "show": "भगवद्गीता अध्याय 18, श्लोक 66\nसबसे बड़ा आश्वासन",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "सब धर्मों को छोड़कर, केवल मेरी शरण में आ जाओ।",
+      "show": "सब धर्मों को छोड़कर, केवल मेरी शरण में आ जाओ।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "मैं तुम्हें सभी पापों से मुक्त कर दूँगा, शोक मत करो।",
+      "show": "मैं तुम्हें सभी पापों से मुक्त कर दूँगा, शोक मत करो।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "हर बोझ अकेले उठाना ज़रूरी नहीं।",
+      "show": "हर बोझ अकेले उठाना ज़रूरी नहीं।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "क्या आपने कभी यह भरोसा महसूस किया है? कमेंट में बताइए।",
+      "show": "क्या आपने कभी यह भरोसा महसूस किया है? कमेंट में बताइए।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    }
+  ],
+  "caption": "श्री कृष्ण की सबसे बड़ी सीख क्या है? 🙏\nभगवद्गीता 18.66 | क्या आपने कभी यह भरोसा महसूस किया है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Bhakti #Shorts",
+  "tags": [
+    "Bhagavad Gita",
+    "Gita",
+    "Krishna",
+    "Shri Krishna",
+    "Gita Gyan",
+    "Krishna Motivation",
+    "Hindi Motivation",
+    "भगवद्गीता",
+    "श्री कृष्ण",
+    "गीता ज्ञान",
+    "Gita Geek",
+    "Shorts",
+    "Surrender",
+    "Bhakti",
+    "शरणागति",
+    "भक्ति",
+    "Gita 18.66"
+  ]
+}

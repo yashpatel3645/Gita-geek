@@ -1,0 +1,75 @@
+{
+  "title": "सुख और दुख में कैसे रहें? श्री कृष्ण की सीख",
+  "voice": "Charon",
+  "art": [
+    "art/scenes/05_arjuna_grief.jpg",
+    "art/scenes/04_teaching.jpg",
+    "art/scenes/06_arjuna_rises.jpg",
+    "art/scenes/03_chariot.jpg",
+    "art/scenes/02_flute.jpg",
+    "art/scenes/01_portrait.jpg"
+  ],
+  "hook": [
+    "सुख हो या दुख",
+    "डगमगाओ मत!",
+    "श्री कृष्ण की सीख"
+  ],
+  "lines": [
+    {
+      "say": "खुशी में उड़ जाना, और दुख में टूट जाना, क्या आपके साथ भी होता है?",
+      "show": "खुशी में उड़ जाना, और दुख में टूट जाना, क्या आपके साथ भी होता है?",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "गीता में श्री कृष्ण कहते हैं:",
+      "show": "भगवद्गीता अध्याय 2, श्लोक 38\nसमभाव की सीख",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "सुख और दुख, लाभ और हानि, जीत और हार को समान समझकर,",
+      "show": "सुख और दुख, लाभ और हानि, जीत और हार को समान समझकर,",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "अपने कर्तव्य के लिए तैयार हो जाओ।",
+      "show": "अपने कर्तव्य के लिए तैयार हो जाओ।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "हालात बदलते रहेंगे, पर आपका संतुलन आपके हाथ में है।",
+      "show": "हालात बदलते रहेंगे, पर आपका संतुलन आपके हाथ में है।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "आप मुश्किल समय में खुद को कैसे संभालते हैं? कमेंट में बताइए।",
+      "show": "आप मुश्किल समय में खुद को कैसे संभालते हैं? कमेंट में बताइए।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    }
+  ],
+  "caption": "सुख और दुख में कैसे रहें? श्री कृष्ण की सीख 🙏\nभगवद्गीता 2.38 | आप मुश्किल समय में खुद को कैसे संभालते हैं? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Balance #Shorts",
+  "tags": [
+    "Bhagavad Gita",
+    "Gita",
+    "Krishna",
+    "Shri Krishna",
+    "Gita Gyan",
+    "Krishna Motivation",
+    "Hindi Motivation",
+    "भगवद्गीता",
+    "श्री कृष्ण",
+    "गीता ज्ञान",
+    "Gita Geek",
+    "Shorts",
+    "Sukh Dukh",
+    "Balance",
+    "सुख दुख",
+    "समभाव",
+    "Gita 2.38"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "title": "सच्ची सफलता क्या है? श्री कृष्ण का जवाब",
+  "voice": "Charon",
+  "art": [
+    "art/scenes/06_arjuna_rises.jpg",
+    "art/scenes/04_teaching.jpg",
+    "art/scenes/03_chariot.jpg",
+    "art/scenes/02_flute.jpg",
+    "art/scenes/06_arjuna_rises.jpg",
+    "art/scenes/01_portrait.jpg"
+  ],
+  "hook": [
+    "सच्ची सफलता",
+    "क्या है?",
+    "श्री कृष्ण का जवाब"
+  ],
+  "lines": [
+    {
+      "say": "क्या सिर्फ़ जीतना ही सफलता है?",
+      "show": "क्या सिर्फ़ जीतना ही सफलता है?",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "गीता में श्री कृष्ण कहते हैं:",
+      "show": "भगवद्गीता अध्याय 2, श्लोक 48\nसफलता का रहस्य",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "आसक्ति छोड़कर, सफलता और असफलता में समान रहकर अपना कर्म करो।",
+      "show": "आसक्ति छोड़कर, सफलता और असफलता में समान रहकर अपना कर्म करो।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "मन की इसी समता को योग कहा गया है।",
+      "show": "मन की इसी समता को योग कहा गया है।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "जो हार में टूटता नहीं, और जीत में बहकता नहीं, वही आगे बढ़ता है।",
+      "show": "जो हार में टूटता नहीं, और जीत में बहकता नहीं, वही आगे बढ़ता है।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "आपके लिए सफलता का मतलब क्या है? कमेंट में बताइए।",
+      "show": "आपके लिए सफलता का मतलब क्या है? कमेंट में बताइए।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    }
+  ],
+  "caption": "सच्ची सफलता क्या है? श्री कृष्ण का जवाब 🙏\nभगवद्गीता 2.48 | आपके लिए सफलता का मतलब क्या है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Success #Shorts",
+  "tags": [
+    "Bhagavad Gita",
+    "Gita",
+    "Krishna",
+    "Shri Krishna",
+    "Gita Gyan",
+    "Krishna Motivation",
+    "Hindi Motivation",
+    "भगवद्गीता",
+    "श्री कृष्ण",
+    "गीता ज्ञान",
+    "Gita Geek",
+    "Shorts",
+    "Success",
+    "Success Motivation",
+    "सफलता",
+    "कर्म योग",
+    "Gita 2.48"
+  ]
+}

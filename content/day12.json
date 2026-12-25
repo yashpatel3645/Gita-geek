@@ -1,0 +1,75 @@
+{
+  "title": "दूसरों से तुलना करना बंद करें: श्री कृष्ण की सीख",
+  "voice": "Charon",
+  "art": [
+    "art/scenes/05_arjuna_grief.jpg",
+    "art/scenes/04_teaching.jpg",
+    "art/scenes/03_chariot.jpg",
+    "art/scenes/02_flute.jpg",
+    "art/scenes/06_arjuna_rises.jpg",
+    "art/scenes/01_portrait.jpg"
+  ],
+  "hook": [
+    "तुलना",
+    "करना बंद करें!",
+    "श्री कृष्ण की सीख"
+  ],
+  "lines": [
+    {
+      "say": "क्या आप भी दूसरों को देखकर खुद को कम समझते हैं?",
+      "show": "क्या आप भी दूसरों को देखकर खुद को कम समझते हैं?",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "गीता में श्री कृष्ण कहते हैं:",
+      "show": "भगवद्गीता अध्याय 3, श्लोक 35\nअपना रास्ता",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "दूसरे के धर्म को अच्छी तरह निभाने से, अपना धर्म श्रेष्ठ है,",
+      "show": "दूसरे के धर्म को अच्छी तरह निभाने से, अपना धर्म श्रेष्ठ है,",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "चाहे उसमें कुछ कमी ही क्यों न हो।",
+      "show": "चाहे उसमें कुछ कमी ही क्यों न हो।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "आपका रास्ता अलग है, इसलिए आपकी रफ़्तार भी अलग है।",
+      "show": "आपका रास्ता अलग है, इसलिए आपकी रफ़्तार भी अलग है।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "आप अपनी कौन सी खूबी पर गर्व करते हैं? कमेंट में बताइए।",
+      "show": "आप अपनी कौन सी खूबी पर गर्व करते हैं? कमेंट में बताइए।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    }
+  ],
+  "caption": "दूसरों से तुलना करना बंद करें: श्री कृष्ण की सीख 🙏\nभगवद्गीता 3.35 | आप अपनी कौन सी खूबी पर गर्व करते हैं? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #SelfGrowth #Shorts",
+  "tags": [
+    "Bhagavad Gita",
+    "Gita",
+    "Krishna",
+    "Shri Krishna",
+    "Gita Gyan",
+    "Krishna Motivation",
+    "Hindi Motivation",
+    "भगवद्गीता",
+    "श्री कृष्ण",
+    "गीता ज्ञान",
+    "Gita Geek",
+    "Shorts",
+    "Stop Comparing",
+    "Self Growth",
+    "तुलना",
+    "आत्मविश्वास",
+    "Gita 3.35"
+  ]
+}

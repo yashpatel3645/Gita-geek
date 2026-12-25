@@ -1,0 +1,75 @@
+{
+  "title": "चिंता करना कैसे बंद करें? श्री कृष्ण का भरोसा",
+  "voice": "Charon",
+  "art": [
+    "art/scenes/05_arjuna_grief.jpg",
+    "art/scenes/04_teaching.jpg",
+    "art/scenes/02_flute.jpg",
+    "art/scenes/01_portrait.jpg",
+    "art/scenes/07_storm.jpg",
+    "art/scenes/01_portrait.jpg"
+  ],
+  "hook": [
+    "चिंता",
+    "सोने नहीं देती?",
+    "श्री कृष्ण का भरोसा"
+  ],
+  "lines": [
+    {
+      "say": "कल की चिंता आपको रातभर जगाए रखती है?",
+      "show": "कल की चिंता आपको रातभर जगाए रखती है?",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "गीता में श्री कृष्ण कहते हैं:",
+      "show": "भगवद्गीता अध्याय 9, श्लोक 22\nश्री कृष्ण का भरोसा",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "जो भक्त अनन्य भाव से मेरा चिंतन और उपासना करते हैं,",
+      "show": "जो भक्त अनन्य भाव से मेरा चिंतन और उपासना करते हैं,",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "उनके योग और क्षेम का भार मैं स्वयं उठाता हूँ।",
+      "show": "उनके योग और क्षेम का भार मैं स्वयं उठाता हूँ।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "अपना काम पूरे मन से कीजिए, और बाकी भरोसे पर छोड़ दीजिए।",
+      "show": "अपना काम पूरे मन से कीजिए, और बाकी भरोसे पर छोड़ दीजिए।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    },
+    {
+      "say": "आपकी सबसे बड़ी चिंता क्या है? कमेंट में बताइए।",
+      "show": "आपकी सबसे बड़ी चिंता क्या है? कमेंट में बताइए।",
+      "style": "gripping Hindi storyteller",
+      "shloka": false
+    }
+  ],
+  "caption": "चिंता करना कैसे बंद करें? श्री कृष्ण का भरोसा 🙏\nभगवद्गीता 9.22 | आपकी सबसे बड़ी चिंता क्या है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Peace #Shorts",
+  "tags": [
+    "Bhagavad Gita",
+    "Gita",
+    "Krishna",
+    "Shri Krishna",
+    "Gita Gyan",
+    "Krishna Motivation",
+    "Hindi Motivation",
+    "भगवद्गीता",
+    "श्री कृष्ण",
+    "गीता ज्ञान",
+    "Gita Geek",
+    "Shorts",
+    "Stop Worrying",
+    "Peace of Mind",
+    "चिंता",
+    "मन की शांति",
+    "Gita 9.22"
+  ]
+}
