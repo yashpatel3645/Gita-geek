@@ -40,6 +40,17 @@ jobs:
           if [ "${{ github.event_name }}" = schedule ] && [ $(( $(date +%s) - $(git log -1 --format=%ct -- posted.txt) )) -lt 4500 ]; then
             echo "SKIP=yes" >> "$GITHUB_ENV"; exit 0
           fi
+          # late timers may only catch up: never more videos than the slots reached so far today
+          if [ "${{ github.event_name }}" = schedule ]; then
+            export TZ=Europe/London
+            now=$((10#$(date +%H%M))); due=0
+            [ $now -ge 815 ] && due=1
+            [ $now -ge 1315 ] && due=2
+            [ $now -ge 1515 ] && due=3
+            made=$(git log --since="$(date -d 'today 00:00' +%s)" --format=%s -- posted.txt | grep -c '^Posting' || true)
+            if [ "$made" -ge "$due" ]; then echo "SKIP=yes" >> "$GITHUB_ENV"; exit 0; fi
+            unset TZ
+          fi
           episode="$(python3 next.py)"
           echo "EPISODE=$episode" >> "$GITHUB_ENV"
       - if: env.SKIP != 'yes'
