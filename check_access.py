@@ -1,13 +1,14 @@
-"""Says what the saved keys may read. This log is public, so it prints permission names only: no keys, ids or numbers."""
-import json, os, urllib.error, urllib.parse, urllib.request
+"""Says which Facebook fields the saved key may read. This log is public, so it prints names only: no keys, ids or numbers."""
+import json, os, re, urllib.error, urllib.parse, urllib.request
 
-E = os.environ
-FB = "https://graph.facebook.com/v25.0"
+FB = "https://graph.facebook.com/v26.0"
+TOKEN, PAGE = os.environ["FB_PAGE_TOKEN"], os.environ["FB_PAGE_ID"]
 
 
-def call(url, data=None, headers=None):
+def call(path, **query):
+    url = f"{FB}/{path}?" + urllib.parse.urlencode({**query, "access_token": TOKEN})
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, data, headers or {}), timeout=60) as r:
+        with urllib.request.urlopen(url, timeout=60) as r:
             return r.status, json.loads(r.read())
     except urllib.error.HTTPError as e:
         try:
@@ -17,39 +18,27 @@ def call(url, data=None, headers=None):
 
 
 def why(body):
-    error = body.get("error")
-    if isinstance(error, dict):
-        return {"code": error.get("code"), "status": error.get("status"),
-                "reasons": [d.get("reason") for d in error.get("details", []) if d.get("reason")]}
-    return error
+    e = body.get("error") or {}
+    return (e.get("code"), re.sub(r"\d{5,}", "#", e.get("message", ""))[:300]) if e else ""
 
 
-form = urllib.parse.urlencode(dict(client_id=E["YT_CLIENT_ID"], client_secret=E["YT_CLIENT_SECRET"],
-                                   refresh_token=E["YT_REFRESH_TOKEN"], grant_type="refresh_token")).encode()
-status, body = call("https://oauth2.googleapis.com/token", form)
-print("youtube sign-in", status, "scopes:", body.get("scope"), why(body) if status != 200 else "")
-if status == 200:
-    auth = {"Authorization": "Bearer " + body["access_token"]}
-    for name, url in {
-        "channel": "https://www.googleapis.com/youtube/v3/channels?part=statistics&mine=true",
-        "analytics": "https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-12-01&endDate=2026-12-26&metrics=views",
-    }.items():
-        status, answer = call(url, headers=auth)
-        print("youtube", name, status, "has data" if answer.get("items") or "rows" in answer else "", why(answer) or "")
-
-for name in ("IG_ACCESS_TOKEN", "FB_PAGE_TOKEN"):
-    token = E[name]
-    q = urllib.parse.quote(token)
-    status, body = call(f"{FB}/debug_token?input_token={q}&access_token={q}")
-    data = body.get("data", {})
-    print(name, status, "type:", data.get("type"), "scopes:", data.get("scopes"),
-          "never expires" if data.get("expires_at") == 0 else "expires", why(body) or "")
-
-user, q = E["IG_USER_ID"], urllib.parse.quote(E["IG_ACCESS_TOKEN"])
-status, body = call(f"{FB}/{user}?fields=followers_count&access_token={q}")
-print("instagram account", status, "followers" if "followers_count" in body else "", why(body) or "")
-status, body = call(f"{FB}/{user}/media?fields=id,like_count&limit=1&access_token={q}")
-print("instagram media", status, len(body.get("data", [])), why(body) or "")
-if body.get("data"):
-    status, body = call(f"{FB}/{body['data'][0]['id']}/insights?metric=views,reach,saved,shares&access_token={q}")
-    print("instagram views", status, [m["name"] for m in body.get("data", [])], why(body) or "")
+s, b = call("me", fields="id,name,followers_count,fan_count")
+print("page:", s, sorted(b) if s == 200 else "", "same page" if b.get("id") == PAGE else "other id", why(b))
+reel = None
+for edge in ("video_reels", "videos", "published_posts"):
+    for field in ("id", "description", "created_time", "permalink_url", "views", "likes.summary(true).limit(0)",
+                  "comments.summary(true).limit(0)", "reactions.summary(true).limit(0)", "published", "status", "shares"):
+        s, b = call(f"me/{edge}", fields=f"id,{field}", limit=2)
+        rows = b.get("data", [])
+        name = field.split(".")[0]
+        print(edge, name, s, "rows", len(rows), "given" if any(name in r for r in rows) else "not given",
+              "type " + type(rows[0].get(name)).__name__ if rows else "", why(b))
+        if edge == "video_reels" and rows and not reel:
+            reel = rows[0]["id"]
+if reel:
+    for path, q in ((f"{reel}/video_insights", {}), (f"{reel}/video_insights", {"metric": "fb_reels_total_plays"}),
+                    (f"{reel}/video_insights", {"metric": "blue_reels_play_count"})):
+        s, b = call(path, **q)
+        print("reel insights", q, s, [m["name"] for m in b.get("data", [])], why(b))
+s, b = call("me/insights", metric="page_media_view", period="day")
+print("page insights", s, [m["name"] for m in b.get("data", [])], why(b))
