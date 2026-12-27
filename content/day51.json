@@ -1,0 +1,74 @@
+{
+ "title": "सुकून चाहिए? ये 3 चीज़ें छोड़ें",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg"
+ ],
+ "hook": [
+  "सुकून",
+  "चाहिए?",
+  "ये छोड़ दीजिए"
+ ],
+ "lines": [
+  {
+   "say": "सब कुछ होते हुए भी क्या मन बेचैन रहता है?",
+   "show": "सब कुछ होते हुए भी क्या मन बेचैन रहता है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 2, श्लोक 71\nअहंकार छोड़ो",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जो मनुष्य सब कामनाएँ छोड़कर, बिना लालसा के रहता है,",
+   "show": "जो मनुष्य सब कामनाएँ छोड़कर, बिना लालसा के रहता है,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जिसमें न ममता है न अहंकार, वही शांति पाता है।",
+   "show": "जिसमें न ममता है न अहंकार, वही शांति पाता है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "कम पकड़िए, ज़्यादा सुकून पाइए।",
+   "show": "कम पकड़िए, ज़्यादा सुकून पाइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप आज क्या छोड़ना चाहेंगे? कमेंट में बताइए।",
+   "show": "आप आज क्या छोड़ना चाहेंगे? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "सुकून चाहिए? ये 3 चीज़ें छोड़ें 🙏\nभगवद्गीता 2.71 | आप आज क्या छोड़ना चाहेंगे? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #LetGo #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Let Go",
+  "LetGo",
+  "सुकून",
+  "Gita 2.71"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "title": "क्या सब बोझ आप पर है? श्री कृष्ण",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg"
+ ],
+ "hook": [
+  "सारा बोझ",
+  "आप पर?",
+  "श्री कृष्ण का जवाब"
+ ],
+ "lines": [
+  {
+   "say": "क्या लगता है कि सब कुछ अकेले आपको ही सँभालना है?",
+   "show": "क्या लगता है कि सब कुछ अकेले आपको ही सँभालना है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "विराट रूप दिखाकर कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 11, श्लोक 33\nनिमित्त बनो",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "उठो और यश प्राप्त करो,",
+   "show": "उठो और यश प्राप्त करो,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "हे अर्जुन, तुम तो केवल निमित्त बन जाओ।",
+   "show": "हे अर्जुन, तुम तो केवल निमित्त बन जाओ।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "अपना हिस्सा पूरी लगन से कीजिए, बाकी भार छोड़ दीजिए।",
+   "show": "अपना हिस्सा पूरी लगन से कीजिए, बाकी भार छोड़ दीजिए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप कौन सी चिंता कृष्ण को सौंपेंगे? कमेंट में बताइए।",
+   "show": "आप कौन सी चिंता कृष्ण को सौंपेंगे? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "क्या सब बोझ आप पर है? श्री कृष्ण 🙏\nभगवद्गीता 11.33 | आप कौन सी चिंता कृष्ण को सौंपेंगे? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Surrender #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Surrender",
+  "समर्पण",
+  "Gita 11.33"
+ ]
+}

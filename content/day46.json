@@ -1,0 +1,74 @@
+{
+ "title": "आपका सबसे बड़ा दुश्मन कौन है?",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg"
+ ],
+ "hook": [
+  "असली दुश्मन",
+  "कौन है?",
+  "श्री कृष्ण का जवाब"
+ ],
+ "lines": [
+  {
+   "say": "आपको सबसे ज़्यादा कौन रोकता है, लोग या आपका अपना मन?",
+   "show": "आपको सबसे ज़्यादा कौन रोकता है, लोग या आपका अपना मन?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 6, श्लोक 6\nमन मित्र या शत्रु",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जिसने अपने मन को जीत लिया, उसका मन ही उसका मित्र है,",
+   "show": "जिसने अपने मन को जीत लिया, उसका मन ही उसका मित्र है,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जिसने नहीं जीता, उसका मन शत्रु की तरह व्यवहार करता है।",
+   "show": "जिसने नहीं जीता, उसका मन शत्रु की तरह व्यवहार करता है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "मन की हर बात मानना ज़रूरी नहीं।",
+   "show": "मन की हर बात मानना ज़रूरी नहीं।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आपका मन आपसे क्या कहता है? कमेंट में बताइए।",
+   "show": "आपका मन आपसे क्या कहता है? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "आपका सबसे बड़ा दुश्मन कौन है? 🙏\nभगवद्गीता 6.6 | आपका मन आपसे क्या कहता है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Mindset #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Mind Control",
+  "Mindset",
+  "मन",
+  "Gita 6.6"
+ ]
+}

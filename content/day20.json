@@ -1,0 +1,73 @@
+{
+ "title": "अर्जुन ने सेना छोड़कर कृष्ण को क्यों चुना?",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg"
+ ],
+ "hook": [
+  "सेना या",
+  "श्री कृष्ण?",
+  "आप क्या चुनते?"
+ ],
+ "lines": [
+  {
+   "say": "एक तरफ़ विशाल सेना, दूसरी तरफ़ बिना हथियार के कृष्ण। आप क्या चुनते?",
+   "show": "एक तरफ़ विशाल सेना, दूसरी तरफ़ बिना हथियार के कृष्ण। आप क्या चुनते?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "महाभारत में यही चुनाव आया था:",
+   "show": "महाभारत, उद्योग पर्व\nकृष्ण या सेना?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "दुर्योधन ने खुशी से नारायणी सेना ले ली,",
+   "show": "दुर्योधन ने खुशी से नारायणी सेना ले ली,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "और अर्जुन ने केवल श्री कृष्ण को माँगा।",
+   "show": "और अर्जुन ने केवल श्री कृष्ण को माँगा।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जीवन में भीड़ से ज़्यादा, सही मार्गदर्शक ज़रूरी है।",
+   "show": "जीवन में भीड़ से ज़्यादा, सही मार्गदर्शक ज़रूरी है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आपका सबसे सच्चा मार्गदर्शक कौन है? कमेंट में बताइए।",
+   "show": "आपका सबसे सच्चा मार्गदर्शक कौन है? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "अर्जुन ने सेना छोड़कर कृष्ण को क्यों चुना? 🙏\nमहाभारत, उद्योग पर्व | आपका सबसे सच्चा मार्गदर्शक कौन है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Mahabharata #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Mahabharata Story",
+  "Mahabharata",
+  "महाभारत"
+ ]
+}

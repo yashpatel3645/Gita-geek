@@ -1,0 +1,74 @@
+{
+ "title": "गीता का ज्ञान कब शुरू हुआ?",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg"
+ ],
+ "hook": [
+  "गीता क्विज़",
+  "ज्ञान कब मिला?",
+  "क्या आप जानते हैं?"
+ ],
+ "lines": [
+  {
+   "say": "गीता का उपदेश असल में किस पल शुरू हुआ?",
+   "show": "गीता का उपदेश असल में किस पल शुरू हुआ?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जब अर्जुन ने मदद माँगी:",
+   "show": "भगवद्गीता अध्याय 2, श्लोक 7\nगीता की शुरुआत",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "अर्जुन ने कहा, मेरा मन भ्रमित है, मैं अपना कर्तव्य नहीं समझ पा रहा,",
+   "show": "अर्जुन ने कहा, मेरा मन भ्रमित है, मैं अपना कर्तव्य नहीं समझ पा रहा,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "मैं आपका शिष्य हूँ, शरण में हूँ, मुझे सही राह बताइए।",
+   "show": "मैं आपका शिष्य हूँ, शरण में हूँ, मुझे सही राह बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "मदद माँगना कमज़ोरी नहीं, समझ की शुरुआत है।",
+   "show": "मदद माँगना कमज़ोरी नहीं, समझ की शुरुआत है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप मुश्किल में किससे सलाह लेते हैं? कमेंट में बताइए।",
+   "show": "आप मुश्किल में किससे सलाह लेते हैं? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "गीता का ज्ञान कब शुरू हुआ? 🙏\nभगवद्गीता 2.7 | आप मुश्किल में किससे सलाह लेते हैं? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #GitaQuiz #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Gita Quiz",
+  "GitaQuiz",
+  "गीता क्विज़",
+  "Gita 2.7"
+ ]
+}

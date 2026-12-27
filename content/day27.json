@@ -1,0 +1,74 @@
+{
+ "title": "मन को शांति कैसे मिले? श्री कृष्ण",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg"
+ ],
+ "hook": [
+  "शांति",
+  "कहाँ मिलेगी?",
+  "श्री कृष्ण का जवाब"
+ ],
+ "lines": [
+  {
+   "say": "एक इच्छा पूरी होते ही, दूसरी खड़ी हो जाती है?",
+   "show": "एक इच्छा पूरी होते ही, दूसरी खड़ी हो जाती है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 2, श्लोक 70\nसागर जैसी शांति",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जैसे नदियाँ भरे हुए सागर में समाकर उसे विचलित नहीं करतीं,",
+   "show": "जैसे नदियाँ भरे हुए सागर में समाकर उसे विचलित नहीं करतीं,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "वैसे ही जिसे इच्छाएँ हिला नहीं पातीं, उसी को शांति मिलती है।",
+   "show": "वैसे ही जिसे इच्छाएँ हिला नहीं पातीं, उसी को शांति मिलती है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "हर इच्छा के पीछे भागना ज़रूरी नहीं।",
+   "show": "हर इच्छा के पीछे भागना ज़रूरी नहीं।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आपको शांति कब महसूस होती है? कमेंट में बताइए।",
+   "show": "आपको शांति कब महसूस होती है? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "मन को शांति कैसे मिले? श्री कृष्ण 🙏\nभगवद्गीता 2.70 | आपको शांति कब महसूस होती है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #InnerPeace #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Inner Peace",
+  "InnerPeace",
+  "शांति",
+  "Gita 2.70"
+ ]
+}

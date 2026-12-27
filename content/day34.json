@@ -1,0 +1,74 @@
+{
+ "title": "भगवान कहाँ रहते हैं? श्री कृष्ण का जवाब",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg"
+ ],
+ "hook": [
+  "भगवान",
+  "कहाँ हैं?",
+  "श्री कृष्ण का जवाब"
+ ],
+ "lines": [
+  {
+   "say": "आप भगवान को कहाँ-कहाँ ढूँढते हैं?",
+   "show": "आप भगवान को कहाँ-कहाँ ढूँढते हैं?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 10, श्लोक 20\nभीतर के भगवान",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "हे अर्जुन, मैं सब प्राणियों के हृदय में बसने वाली आत्मा हूँ,",
+   "show": "हे अर्जुन, मैं सब प्राणियों के हृदय में बसने वाली आत्मा हूँ,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "मैं ही सब जीवों का आदि, मध्य और अंत हूँ।",
+   "show": "मैं ही सब जीवों का आदि, मध्य और अंत हूँ।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "इसलिए हर इंसान से सम्मान के साथ पेश आइए।",
+   "show": "इसलिए हर इंसान से सम्मान के साथ पेश आइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आपको भगवान की मौजूदगी कब महसूस होती है? कमेंट में बताइए।",
+   "show": "आपको भगवान की मौजूदगी कब महसूस होती है? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "भगवान कहाँ रहते हैं? श्री कृष्ण का जवाब 🙏\nभगवद्गीता 10.20 | आपको भगवान की मौजूदगी कब महसूस होती है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Spiritual #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "God Within",
+  "Spiritual",
+  "आत्मा",
+  "Gita 10.20"
+ ]
+}

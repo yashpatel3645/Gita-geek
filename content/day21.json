@@ -1,0 +1,74 @@
+{
+ "title": "मेहनत बेकार लग रही है? श्री कृष्ण का भरोसा",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg"
+ ],
+ "hook": [
+  "मेहनत",
+  "बेकार गई?",
+  "श्री कृष्ण का भरोसा"
+ ],
+ "lines": [
+  {
+   "say": "क्या लगता है कि आपकी सारी कोशिश बेकार जा रही है?",
+   "show": "क्या लगता है कि आपकी सारी कोशिश बेकार जा रही है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 2, श्लोक 40\nकोई प्रयास व्यर्थ नहीं",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "इस कर्मयोग के रास्ते में कोई प्रयास नष्ट नहीं होता,",
+   "show": "इस कर्मयोग के रास्ते में कोई प्रयास नष्ट नहीं होता,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "इसका थोड़ा सा अभ्यास भी बड़े भय से बचा लेता है।",
+   "show": "इसका थोड़ा सा अभ्यास भी बड़े भय से बचा लेता है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "अच्छी शुरुआत छोटी हो, तब भी उसकी कीमत होती है।",
+   "show": "अच्छी शुरुआत छोटी हो, तब भी उसकी कीमत होती है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप किस कोशिश को जारी रखेंगे? कमेंट में बताइए।",
+   "show": "आप किस कोशिश को जारी रखेंगे? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "मेहनत बेकार लग रही है? श्री कृष्ण का भरोसा 🙏\nभगवद्गीता 2.40 | आप किस कोशिश को जारी रखेंगे? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Motivation #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Never Give Up",
+  "Motivation",
+  "हार मत मानो",
+  "Gita 2.40"
+ ]
+}

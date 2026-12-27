@@ -1,0 +1,73 @@
+{
+ "title": "जो आज कठिन है, वही कल सुख देगा",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg"
+ ],
+ "hook": [
+  "आज कड़वा",
+  "कल अमृत!",
+  "श्री कृष्ण की सीख"
+ ],
+ "lines": [
+  {
+   "say": "सुबह उठना, मेहनत करना, शुरू में इतना भारी क्यों लगता है?",
+   "show": "सुबह उठना, मेहनत करना, शुरू में इतना भारी क्यों लगता है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 18, श्लोक 37\nपहले कड़वा, फिर मीठा",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जो सुख शुरू में विष जैसा लगे,",
+   "show": "जो सुख शुरू में विष जैसा लगे,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "पर अंत में अमृत जैसा हो, वही सात्त्विक सुख है।",
+   "show": "पर अंत में अमृत जैसा हो, वही सात्त्विक सुख है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आज की थोड़ी कठिनाई, कल की बड़ी खुशी बन सकती है।",
+   "show": "आज की थोड़ी कठिनाई, कल की बड़ी खुशी बन सकती है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप कौन सी अच्छी आदत शुरू करेंगे? कमेंट में बताइए।",
+   "show": "आप कौन सी अच्छी आदत शुरू करेंगे? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "जो आज कठिन है, वही कल सुख देगा 🙏\nभगवद्गीता 18.37 | आप कौन सी अच्छी आदत शुरू करेंगे? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Discipline #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Discipline",
+  "अनुशासन",
+  "Gita 18.37"
+ ]
+}

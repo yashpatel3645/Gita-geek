@@ -1,0 +1,74 @@
+{
+ "title": "मन भटकता कहाँ से है? श्री कृष्ण",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg"
+ ],
+ "hook": [
+  "फ़ोन",
+  "छूटता नहीं?",
+  "श्री कृष्ण की चेतावनी"
+ ],
+ "lines": [
+  {
+   "say": "एक बार देखा, और फिर बार-बार देखने का मन करने लगा?",
+   "show": "एक बार देखा, और फिर बार-बार देखने का मन करने लगा?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 2, श्लोक 62\nगिरावट की शुरुआत",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "विषयों के बारे में सोचते रहने से उनसे लगाव हो जाता है,",
+   "show": "विषयों के बारे में सोचते रहने से उनसे लगाव हो जाता है,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "लगाव से चाहत पैदा होती है, और रुकावट आने पर क्रोध।",
+   "show": "लगाव से चाहत पैदा होती है, और रुकावट आने पर क्रोध।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "इसलिए ध्यान रखिए कि आप बार-बार क्या देख और सोच रहे हैं।",
+   "show": "इसलिए ध्यान रखिए कि आप बार-बार क्या देख और सोच रहे हैं।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप किस आदत को कम करना चाहते हैं? कमेंट में बताइए।",
+   "show": "आप किस आदत को कम करना चाहते हैं? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "मन भटकता कहाँ से है? श्री कृष्ण 🙏\nभगवद्गीता 2.62 | आप किस आदत को कम करना चाहते हैं? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Focus #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Digital Detox",
+  "Focus",
+  "आदत",
+  "Gita 2.62"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": "गीता सुनकर अर्जुन ने क्या कहा?",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg"
+ ],
+ "hook": [
+  "गीता क्विज़",
+  "अर्जुन बदले?",
+  "क्या आप जानते हैं?"
+ ],
+ "lines": [
+  {
+   "say": "पूरी गीता सुनने के बाद अर्जुन ने क्या कहा?",
+   "show": "पूरी गीता सुनने के बाद अर्जुन ने क्या कहा?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "अर्जुन का जवाब था:",
+   "show": "भगवद्गीता अध्याय 18, श्लोक 73\nअर्जुन का जवाब",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आपकी कृपा से मेरा भ्रम दूर हो गया, मुझे स्मृति मिल गई,",
+   "show": "आपकी कृपा से मेरा भ्रम दूर हो गया, मुझे स्मृति मिल गई,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "अब मेरे संदेह मिट गए, मैं आपकी आज्ञा का पालन करूँगा।",
+   "show": "अब मेरे संदेह मिट गए, मैं आपकी आज्ञा का पालन करूँगा।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "सही ज्ञान डरे हुए मन को भी खड़ा कर देता है।",
+   "show": "सही ज्ञान डरे हुए मन को भी खड़ा कर देता है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता की कौन सी सीख आपको सबसे प्रिय है? कमेंट में बताइए।",
+   "show": "गीता की कौन सी सीख आपको सबसे प्रिय है? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "गीता सुनकर अर्जुन ने क्या कहा? 🙏\nभगवद्गीता 18.73 | गीता की कौन सी सीख आपको सबसे प्रिय है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #GitaQuiz #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Arjuna",
+  "GitaQuiz",
+  "अर्जुन",
+  "Gita 18.73"
+ ]
+}

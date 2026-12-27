@@ -1,0 +1,74 @@
+{
+ "title": "बच्चे आपकी बात नहीं मानते? श्री कृष्ण",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg"
+ ],
+ "hook": [
+  "लोग आपसे",
+  "क्या सीखते हैं?",
+  "श्री कृष्ण की सीख"
+ ],
+ "lines": [
+  {
+   "say": "आप कहते कुछ हैं, और बच्चे करते कुछ और?",
+   "show": "आप कहते कुछ हैं, और बच्चे करते कुछ और?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 3, श्लोक 21\nआप उदाहरण हैं",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "श्रेष्ठ व्यक्ति जैसा आचरण करता है,",
+   "show": "श्रेष्ठ व्यक्ति जैसा आचरण करता है,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "दूसरे लोग भी वैसा ही करने लगते हैं।",
+   "show": "दूसरे लोग भी वैसा ही करने लगते हैं।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "उपदेश से पहले उदाहरण बनिए।",
+   "show": "उपदेश से पहले उदाहरण बनिए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आपने अपने बड़ों से क्या सीखा? कमेंट में बताइए।",
+   "show": "आपने अपने बड़ों से क्या सीखा? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "बच्चे आपकी बात नहीं मानते? श्री कृष्ण 🙏\nभगवद्गीता 3.21 | आपने अपने बड़ों से क्या सीखा? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Parenting #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Leadership",
+  "Parenting",
+  "परवरिश",
+  "Gita 3.21"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": "गुरु से ज्ञान कैसे लें? श्री कृष्ण",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg"
+ ],
+ "hook": [
+  "सीखने का",
+  "सही तरीका",
+  "श्री कृष्ण की सीख"
+ ],
+ "lines": [
+  {
+   "say": "क्या आप सीखना चाहते हैं, पर सवाल पूछने में झिझकते हैं?",
+   "show": "क्या आप सीखना चाहते हैं, पर सवाल पूछने में झिझकते हैं?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 4, श्लोक 34\nसीखने का तरीका",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "ज्ञानी के पास जाकर विनम्रता से प्रणाम करो,",
+   "show": "ज्ञानी के पास जाकर विनम्रता से प्रणाम करो,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "प्रश्न पूछो और सेवा करो, वे तुम्हें ज्ञान देंगे।",
+   "show": "प्रश्न पूछो और सेवा करो, वे तुम्हें ज्ञान देंगे।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "सवाल पूछने से कोई छोटा नहीं होता।",
+   "show": "सवाल पूछने से कोई छोटा नहीं होता।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आपका सबसे अच्छा शिक्षक कौन रहा है? कमेंट में बताइए।",
+   "show": "आपका सबसे अच्छा शिक्षक कौन रहा है? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "गुरु से ज्ञान कैसे लें? श्री कृष्ण 🙏\nभगवद्गीता 4.34 | आपका सबसे अच्छा शिक्षक कौन रहा है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Learning #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Guru",
+  "Learning",
+  "गुरु",
+  "Gita 4.34"
+ ]
+}

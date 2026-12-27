@@ -1,0 +1,74 @@
+{
+ "title": "अकेलापन महसूस होता है? श्री कृष्ण का वादा",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg"
+ ],
+ "hook": [
+  "अकेले",
+  "पड़ गए?",
+  "श्री कृष्ण का वादा"
+ ],
+ "lines": [
+  {
+   "say": "क्या कभी लगता है कि आपके साथ कोई नहीं है?",
+   "show": "क्या कभी लगता है कि आपके साथ कोई नहीं है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 6, श्लोक 30\nभगवान साथ हैं",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जो मुझे हर जगह देखता है, और सबको मुझमें देखता है,",
+   "show": "जो मुझे हर जगह देखता है, और सबको मुझमें देखता है,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "उससे मैं कभी दूर नहीं होता, और वह मुझसे दूर नहीं होता।",
+   "show": "उससे मैं कभी दूर नहीं होता, और वह मुझसे दूर नहीं होता।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "किसी अपने से बात कीजिए, और याद रखिए, आप अकेले नहीं हैं।",
+   "show": "किसी अपने से बात कीजिए, और याद रखिए, आप अकेले नहीं हैं।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "कमेंट में राधे राधे लिखकर साथ जुड़िए।",
+   "show": "कमेंट में राधे राधे लिखकर साथ जुड़िए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "अकेलापन महसूस होता है? श्री कृष्ण का वादा 🙏\nभगवद्गीता 6.30 | कमेंट में राधे राधे लिखकर साथ जुड़िए।\n#BhagavadGita #Krishna #GitaGeek #Faith #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Loneliness",
+  "Faith",
+  "भरोसा",
+  "Gita 6.30"
+ ]
+}

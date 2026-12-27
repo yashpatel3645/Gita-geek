@@ -1,0 +1,74 @@
+{
+ "title": "दुनिया में रहकर भी शांत कैसे रहें?",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg"
+ ],
+ "hook": [
+  "कमल जैसे",
+  "कैसे बनें?",
+  "श्री कृष्ण की सीख"
+ ],
+ "lines": [
+  {
+   "say": "बुरे माहौल में रहकर भी क्या अच्छा रहा जा सकता है?",
+   "show": "बुरे माहौल में रहकर भी क्या अच्छा रहा जा सकता है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 5, श्लोक 10\nकमल की तरह",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जो अपने कर्म भगवान को अर्पित कर, आसक्ति छोड़कर करता है,",
+   "show": "जो अपने कर्म भगवान को अर्पित कर, आसक्ति छोड़कर करता है,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "उसे पाप वैसे ही नहीं छूता, जैसे कमल के पत्ते को जल।",
+   "show": "उसे पाप वैसे ही नहीं छूता, जैसे कमल के पत्ते को जल।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "माहौल चाहे जैसा हो, अपने मूल्य साफ़ रखिए।",
+   "show": "माहौल चाहे जैसा हो, अपने मूल्य साफ़ रखिए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "कमेंट में जय श्री कृष्ण लिखिए।",
+   "show": "कमेंट में जय श्री कृष्ण लिखिए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "दुनिया में रहकर भी शांत कैसे रहें? 🙏\nभगवद्गीता 5.10 | कमेंट में जय श्री कृष्ण लिखिए।\n#BhagavadGita #Krishna #GitaGeek #Wisdom #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Lotus Leaf",
+  "Wisdom",
+  "कमल",
+  "Gita 5.10"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": "बिना तनाव के काम कैसे करें? श्री कृष्ण",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg"
+ ],
+ "hook": [
+  "काम का",
+  "तनाव?",
+  "श्री कृष्ण का उपाय"
+ ],
+ "lines": [
+  {
+   "say": "काम से ज़्यादा, क्या काम की टेंशन थका देती है?",
+   "show": "काम से ज़्यादा, क्या काम की टेंशन थका देती है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 3, श्लोक 19\nनिःस्वार्थ कर्म",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "इसलिए आसक्ति छोड़कर अपना कर्तव्य लगातार करते रहो,",
+   "show": "इसलिए आसक्ति छोड़कर अपना कर्तव्य लगातार करते रहो,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "क्योंकि बिना आसक्ति के कर्म करने वाला परम को पाता है।",
+   "show": "क्योंकि बिना आसक्ति के कर्म करने वाला परम को पाता है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "ध्यान काम पर रखिए, वाहवाही पर नहीं।",
+   "show": "ध्यान काम पर रखिए, वाहवाही पर नहीं।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आपको काम में सबसे ज़्यादा क्या थकाता है? कमेंट में बताइए।",
+   "show": "आपको काम में सबसे ज़्यादा क्या थकाता है? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "बिना तनाव के काम कैसे करें? श्री कृष्ण 🙏\nभगवद्गीता 3.19 | आपको काम में सबसे ज़्यादा क्या थकाता है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #WorkStress #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Work Stress",
+  "WorkStress",
+  "तनाव",
+  "Gita 3.19"
+ ]
+}

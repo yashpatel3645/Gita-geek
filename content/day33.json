@@ -1,0 +1,74 @@
+{
+ "title": "छोटी बात पर घबरा जाते हैं? श्री कृष्ण",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg"
+ ],
+ "hook": [
+  "छोटी बात",
+  "बड़ी घबराहट?",
+  "श्री कृष्ण की सीख"
+ ],
+ "lines": [
+  {
+   "say": "ज़रा सी बात बिगड़ते ही क्या मन हिल जाता है?",
+   "show": "ज़रा सी बात बिगड़ते ही क्या मन हिल जाता है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 2, श्लोक 56\nस्थिर बुद्धि",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जिसका मन दुख में घबराता नहीं, और सुख का लालची नहीं,",
+   "show": "जिसका मन दुख में घबराता नहीं, और सुख का लालची नहीं,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जो लगाव, भय और क्रोध से मुक्त है, वह स्थिर बुद्धि वाला है।",
+   "show": "जो लगाव, भय और क्रोध से मुक्त है, वह स्थिर बुद्धि वाला है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जवाब देने से पहले एक गहरी साँस लीजिए।",
+   "show": "जवाब देने से पहले एक गहरी साँस लीजिए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप खुद को शांत कैसे करते हैं? कमेंट में बताइए।",
+   "show": "आप खुद को शांत कैसे करते हैं? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "छोटी बात पर घबरा जाते हैं? श्री कृष्ण 🙏\nभगवद्गीता 2.56 | आप खुद को शांत कैसे करते हैं? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Calm #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Stay Calm",
+  "Calm",
+  "धैर्य",
+  "Gita 2.56"
+ ]
+}

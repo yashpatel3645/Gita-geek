@@ -1,0 +1,73 @@
+{
+ "title": "ज्ञानी की पहचान क्या है?",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg"
+ ],
+ "hook": [
+  "सच्चा ज्ञानी",
+  "कौन है?",
+  "श्री कृष्ण का जवाब"
+ ],
+ "lines": [
+  {
+   "say": "क्या बड़ी डिग्री से ही कोई ज्ञानी बन जाता है?",
+   "show": "क्या बड़ी डिग्री से ही कोई ज्ञानी बन जाता है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 5, श्लोक 18\nसमान दृष्टि",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "ज्ञानी लोग विद्वान और विनम्र व्यक्ति को, गाय, हाथी,",
+   "show": "ज्ञानी लोग विद्वान और विनम्र व्यक्ति को, गाय, हाथी,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "और कुत्ते जैसे हर जीव को, समान दृष्टि से देखते हैं।",
+   "show": "और कुत्ते जैसे हर जीव को, समान दृष्टि से देखते हैं।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "किसी को उसके रूप या पद से छोटा मत समझिए।",
+   "show": "किसी को उसके रूप या पद से छोटा मत समझिए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "क्या आप भी सबको बराबर मानते हैं? कमेंट में बताइए।",
+   "show": "क्या आप भी सबको बराबर मानते हैं? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "ज्ञानी की पहचान क्या है? 🙏\nभगवद्गीता 5.18 | क्या आप भी सबको बराबर मानते हैं? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Equality #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Equality",
+  "समदृष्टि",
+  "Gita 5.18"
+ ]
+}

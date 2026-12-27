@@ -1,0 +1,74 @@
+{
+ "title": "अच्छे लोगों के साथ बुरा क्यों? श्री कृष्ण",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg"
+ ],
+ "hook": [
+  "अच्छाई का",
+  "क्या फ़ायदा?",
+  "श्री कृष्ण का भरोसा"
+ ],
+ "lines": [
+  {
+   "say": "अच्छा करके भी तकलीफ़ मिले, तो क्या अच्छाई छोड़ दें?",
+   "show": "अच्छा करके भी तकलीफ़ मिले, तो क्या अच्छाई छोड़ दें?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 6, श्लोक 40\nभलाई का फल",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "हे प्रिय, भलाई करने वाले का विनाश न इस लोक में होता है,",
+   "show": "हे प्रिय, भलाई करने वाले का विनाश न इस लोक में होता है,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "न परलोक में, उसकी कभी दुर्गति नहीं होती।",
+   "show": "न परलोक में, उसकी कभी दुर्गति नहीं होती।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "अपनी अच्छाई को किसी के व्यवहार के कारण मत खोइए।",
+   "show": "अपनी अच्छाई को किसी के व्यवहार के कारण मत खोइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आपने हाल में कौन सा अच्छा काम किया? कमेंट में बताइए।",
+   "show": "आपने हाल में कौन सा अच्छा काम किया? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "अच्छे लोगों के साथ बुरा क्यों? श्री कृष्ण 🙏\nभगवद्गीता 6.40 | आपने हाल में कौन सा अच्छा काम किया? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #GoodKarma #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Good Karma",
+  "GoodKarma",
+  "अच्छाई",
+  "Gita 6.40"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": "भगवान किसकी सुनते हैं? श्री कृष्ण",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg"
+ ],
+ "hook": [
+  "भगवान",
+  "किसकी सुनते हैं?",
+  "श्री कृष्ण का जवाब"
+ ],
+ "lines": [
+  {
+   "say": "क्या भगवान तक पहुँचने का बस एक ही तरीका है?",
+   "show": "क्या भगवान तक पहुँचने का बस एक ही तरीका है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 4, श्लोक 11\nजैसा भाव",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जो जिस भाव से मेरी शरण में आता है,",
+   "show": "जो जिस भाव से मेरी शरण में आता है,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "मैं उसे उसी भाव से स्वीकार करता हूँ।",
+   "show": "मैं उसे उसी भाव से स्वीकार करता हूँ।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "अपने तरीके से, सच्चे मन से याद कीजिए।",
+   "show": "अपने तरीके से, सच्चे मन से याद कीजिए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप भगवान को किस रूप में मानते हैं? कमेंट में बताइए।",
+   "show": "आप भगवान को किस रूप में मानते हैं? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "भगवान किसकी सुनते हैं? श्री कृष्ण 🙏\nभगवद्गीता 4.11 | आप भगवान को किस रूप में मानते हैं? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Bhakti #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Prayer",
+  "Bhakti",
+  "प्रार्थना",
+  "Gita 4.11"
+ ]
+}

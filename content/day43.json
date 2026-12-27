@@ -1,0 +1,73 @@
+{
+ "title": "आप जैसा मानते हैं, वैसे बनते हैं",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg"
+ ],
+ "hook": [
+  "आप वही हैं",
+  "जो मानते हैं!",
+  "श्री कृष्ण की सीख"
+ ],
+ "lines": [
+  {
+   "say": "क्या आपकी सोच ही आपको बना या बिगाड़ रही है?",
+   "show": "क्या आपकी सोच ही आपको बना या बिगाड़ रही है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 17, श्लोक 3\nश्रद्धा",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "हर मनुष्य श्रद्धा से बना है,",
+   "show": "हर मनुष्य श्रद्धा से बना है,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जिसकी जैसी श्रद्धा होती है, वह वैसा ही होता है।",
+   "show": "जिसकी जैसी श्रद्धा होती है, वह वैसा ही होता है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "खुद पर और अच्छाई पर भरोसा रखिए।",
+   "show": "खुद पर और अच्छाई पर भरोसा रखिए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आपका सबसे मज़बूत विश्वास क्या है? कमेंट में बताइए।",
+   "show": "आपका सबसे मज़बूत विश्वास क्या है? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "आप जैसा मानते हैं, वैसे बनते हैं 🙏\nभगवद्गीता 17.3 | आपका सबसे मज़बूत विश्वास क्या है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Mindset #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Mindset",
+  "विश्वास",
+  "Gita 17.3"
+ ]
+}

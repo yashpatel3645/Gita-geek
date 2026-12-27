@@ -1,0 +1,74 @@
+{
+ "title": "पढ़ाई में मन नहीं लगता? श्री कृष्ण का उपाय",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg"
+ ],
+ "hook": [
+  "ध्यान",
+  "भटकता है?",
+  "श्री कृष्ण का उपाय"
+ ],
+ "lines": [
+  {
+   "say": "पढ़ने या काम करने बैठते ही मन कहीं और भाग जाता है?",
+   "show": "पढ़ने या काम करने बैठते ही मन कहीं और भाग जाता है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 6, श्लोक 26\nभटका मन",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "यह चंचल मन जहाँ-जहाँ भी भागे,",
+   "show": "यह चंचल मन जहाँ-जहाँ भी भागे,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "वहाँ से उसे खींचकर, बार-बार वापस ले आओ।",
+   "show": "वहाँ से उसे खींचकर, बार-बार वापस ले आओ।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "मन का भटकना हार नहीं है, उसे लौटाते रहना ही अभ्यास है।",
+   "show": "मन का भटकना हार नहीं है, उसे लौटाते रहना ही अभ्यास है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आपका मन सबसे ज़्यादा कहाँ भागता है? कमेंट में बताइए।",
+   "show": "आपका मन सबसे ज़्यादा कहाँ भागता है? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "पढ़ाई में मन नहीं लगता? श्री कृष्ण का उपाय 🙏\nभगवद्गीता 6.26 | आपका मन सबसे ज़्यादा कहाँ भागता है? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Focus #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Concentration",
+  "Focus",
+  "ध्यान",
+  "Gita 6.26"
+ ]
+}

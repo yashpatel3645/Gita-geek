@@ -19,6 +19,7 @@ Hindi Bhagavad Gita shorts for YouTube, Instagram and Facebook. The owner works 
 - Every video has a cover thumbnail (`thumb.py`). Keep 3 a day until the page has more content, then move to 2 (owner, 27 Dec).
 - Follow `content/day04.json` as the template.
 
-## Status, 25 Dec 2026
-- Days 1-5 posted by hand. Days 6-14 are queued for the autopilot, enough until the morning of 28 Dec. Write more before then.
+## Status, 27 Dec 2026
+- Autopilot posts day13 onwards by itself. Episodes are written up to day56, about two weeks at 3 a day. Write more before about 9 Jan.
+- GitHub's timer is often late or misses runs. A missed slot can be posted by running `autopilot.yml` with `dry_run` false.
 - Not done yet: weekly long video, daily and weekly reports. Unconfirmed: whether the public can see Facebook posts.

@@ -1,0 +1,74 @@
+{
+ "title": "इस संसार को कौन थामे हुए है?",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg"
+ ],
+ "hook": [
+  "सब कुछ",
+  "कौन थामे है?",
+  "श्री कृष्ण का जवाब"
+ ],
+ "lines": [
+  {
+   "say": "यह पूरी सृष्टि आखिर किसके सहारे टिकी है?",
+   "show": "यह पूरी सृष्टि आखिर किसके सहारे टिकी है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 7, श्लोक 7\nसबका आधार",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "हे अर्जुन, मुझसे श्रेष्ठ दूसरा कुछ भी नहीं है,",
+   "show": "हे अर्जुन, मुझसे श्रेष्ठ दूसरा कुछ भी नहीं है,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "यह सारा जगत मुझमें वैसे पिरोया है, जैसे धागे में मोती।",
+   "show": "यह सारा जगत मुझमें वैसे पिरोया है, जैसे धागे में मोती।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "हम सब एक ही धागे से जुड़े हैं, मिलकर रहिए।",
+   "show": "हम सब एक ही धागे से जुड़े हैं, मिलकर रहिए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "कमेंट में जय श्री कृष्ण लिखिए।",
+   "show": "कमेंट में जय श्री कृष्ण लिखिए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "इस संसार को कौन थामे हुए है? 🙏\nभगवद्गीता 7.7 | कमेंट में जय श्री कृष्ण लिखिए।\n#BhagavadGita #Krishna #GitaGeek #Spiritual #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Universe",
+  "Spiritual",
+  "सृष्टि",
+  "Gita 7.7"
+ ]
+}

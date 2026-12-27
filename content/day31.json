@@ -1,0 +1,74 @@
+{
+ "title": "सब कुछ परफ़ेक्ट चाहिए? श्री कृष्ण",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg"
+ ],
+ "hook": [
+  "परफ़ेक्ट",
+  "के चक्कर में?",
+  "श्री कृष्ण की सीख"
+ ],
+ "lines": [
+  {
+   "say": "कमी के डर से क्या आप काम शुरू ही नहीं करते?",
+   "show": "कमी के डर से क्या आप काम शुरू ही नहीं करते?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 18, श्लोक 48\nकोई काम पूर्ण नहीं",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "अपना स्वाभाविक कर्म, दोष होने पर भी, नहीं छोड़ना चाहिए,",
+   "show": "अपना स्वाभाविक कर्म, दोष होने पर भी, नहीं छोड़ना चाहिए,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "क्योंकि हर काम में कोई कमी होती है, जैसे आग के साथ धुआँ।",
+   "show": "क्योंकि हर काम में कोई कमी होती है, जैसे आग के साथ धुआँ।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "अधूरी कोशिश भी, न की गई कोशिश से बेहतर है।",
+   "show": "अधूरी कोशिश भी, न की गई कोशिश से बेहतर है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप कौन सा काम अब शुरू करेंगे? कमेंट में बताइए।",
+   "show": "आप कौन सा काम अब शुरू करेंगे? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "सब कुछ परफ़ेक्ट चाहिए? श्री कृष्ण 🙏\nभगवद्गीता 18.48 | आप कौन सा काम अब शुरू करेंगे? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Motivation #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Perfectionism",
+  "Motivation",
+  "कोशिश",
+  "Gita 18.48"
+ ]
+}

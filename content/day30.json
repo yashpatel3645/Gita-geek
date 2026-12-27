@@ -1,0 +1,73 @@
+{
+ "title": "भगवान को क्या चढ़ाएँ? श्री कृष्ण",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg"
+ ],
+ "hook": [
+  "भगवान को",
+  "क्या चाहिए?",
+  "श्री कृष्ण का जवाब"
+ ],
+ "lines": [
+  {
+   "say": "क्या भगवान को खुश करने के लिए महँगा चढ़ावा चाहिए?",
+   "show": "क्या भगवान को खुश करने के लिए महँगा चढ़ावा चाहिए?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 9, श्लोक 26\nभक्ति का मूल्य",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जो प्रेम से मुझे पत्ता, फूल, फल या जल अर्पित करता है,",
+   "show": "जो प्रेम से मुझे पत्ता, फूल, फल या जल अर्पित करता है,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "उस शुद्ध मन वाले भक्त की भेंट मैं स्वीकार करता हूँ।",
+   "show": "उस शुद्ध मन वाले भक्त की भेंट मैं स्वीकार करता हूँ।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "कीमत वस्तु की नहीं, भाव की होती है।",
+   "show": "कीमत वस्तु की नहीं, भाव की होती है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप भगवान को क्या अर्पित करते हैं? कमेंट में बताइए।",
+   "show": "आप भगवान को क्या अर्पित करते हैं? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "भगवान को क्या चढ़ाएँ? श्री कृष्ण 🙏\nभगवद्गीता 9.26 | आप भगवान को क्या अर्पित करते हैं? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Bhakti #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Bhakti",
+  "भक्ति",
+  "Gita 9.26"
+ ]
+}

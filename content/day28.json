@@ -1,0 +1,74 @@
+{
+ "title": "हर बात पर शक? श्री कृष्ण की चेतावनी",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg"
+ ],
+ "hook": [
+  "हर पल",
+  "शक करते हो?",
+  "श्री कृष्ण की चेतावनी"
+ ],
+ "lines": [
+  {
+   "say": "क्या हर फ़ैसले के बाद भी मन में शक बना रहता है?",
+   "show": "क्या हर फ़ैसले के बाद भी मन में शक बना रहता है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 4, श्लोक 40\nसंशय",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "अज्ञानी, श्रद्धाहीन और संशय में डूबा इंसान भटक जाता है,",
+   "show": "अज्ञानी, श्रद्धाहीन और संशय में डूबा इंसान भटक जाता है,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "संशय करने वाले को न इस लोक में सुख मिलता है, न परलोक में।",
+   "show": "संशय करने वाले को न इस लोक में सुख मिलता है, न परलोक में।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "सवाल पूछिए, जवाब खोजिए, फिर भरोसे से आगे बढ़िए।",
+   "show": "सवाल पूछिए, जवाब खोजिए, फिर भरोसे से आगे बढ़िए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप किस बात पर अटके हुए हैं? कमेंट में बताइए।",
+   "show": "आप किस बात पर अटके हुए हैं? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "हर बात पर शक? श्री कृष्ण की चेतावनी 🙏\nभगवद्गीता 4.40 | आप किस बात पर अटके हुए हैं? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Confidence #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Self Doubt",
+  "Confidence",
+  "संशय",
+  "Gita 4.40"
+ ]
+}

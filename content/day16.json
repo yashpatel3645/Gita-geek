@@ -1,0 +1,74 @@
+{
+ "title": "बोलने से पहले ये याद रखें: श्री कृष्ण",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg"
+ ],
+ "hook": [
+  "आपके शब्द",
+  "घाव देते हैं?",
+  "श्री कृष्ण की सीख"
+ ],
+ "lines": [
+  {
+   "say": "क्या कभी आपके शब्दों ने किसी अपने को दुखाया है?",
+   "show": "क्या कभी आपके शब्दों ने किसी अपने को दुखाया है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 17, श्लोक 15\nमीठी और सच्ची वाणी",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "ऐसी बात बोलो जो किसी को बेचैन न करे,",
+   "show": "ऐसी बात बोलो जो किसी को बेचैन न करे,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जो सच्ची हो, प्रिय हो और भलाई करने वाली हो।",
+   "show": "जो सच्ची हो, प्रिय हो और भलाई करने वाली हो।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "सच बोलिए, पर इस तरह कि सामने वाला टूटे नहीं।",
+   "show": "सच बोलिए, पर इस तरह कि सामने वाला टूटे नहीं।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप आज किससे प्यार से बात करेंगे? कमेंट में बताइए।",
+   "show": "आप आज किससे प्यार से बात करेंगे? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "बोलने से पहले ये याद रखें: श्री कृष्ण 🙏\nभगवद्गीता 17.15 | आप आज किससे प्यार से बात करेंगे? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Speech #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Speak Kindly",
+  "Speech",
+  "वाणी",
+  "Gita 17.15"
+ ]
+}

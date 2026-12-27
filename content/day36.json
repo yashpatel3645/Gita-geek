@@ -1,0 +1,74 @@
+{
+ "title": "कोई अपमान करे तो? श्री कृष्ण की सीख",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg",
+  "art/scenes/01_portrait.jpg",
+  "art/scenes/04_teaching.jpg",
+  "art/scenes/07_storm.jpg"
+ ],
+ "hook": [
+  "अपमान",
+  "हो गया?",
+  "श्री कृष्ण की सीख"
+ ],
+ "lines": [
+  {
+   "say": "किसी की एक कड़वी बात क्या पूरा दिन खराब कर देती है?",
+   "show": "किसी की एक कड़वी बात क्या पूरा दिन खराब कर देती है?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 12, श्लोक 18-19\nमान और अपमान",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "जो शत्रु और मित्र में, मान और अपमान में,",
+   "show": "जो शत्रु और मित्र में, मान और अपमान में,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "सुख और दुख में समान रहता है, वह भक्त मुझे प्रिय है।",
+   "show": "सुख और दुख में समान रहता है, वह भक्त मुझे प्रिय है।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आपकी कीमत किसी की एक बात से तय नहीं होती।",
+   "show": "आपकी कीमत किसी की एक बात से तय नहीं होती।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप आलोचना को कैसे लेते हैं? कमेंट में बताइए।",
+   "show": "आप आलोचना को कैसे लेते हैं? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "कोई अपमान करे तो? श्री कृष्ण की सीख 🙏\nभगवद्गीता 12.18-19 | आप आलोचना को कैसे लेते हैं? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #SelfRespect #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Criticism",
+  "SelfRespect",
+  "सम्मान",
+  "Gita 12.18-19"
+ ]
+}

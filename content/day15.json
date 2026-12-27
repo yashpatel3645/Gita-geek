@@ -1,0 +1,74 @@
+{
+ "title": "काम टालते रहते हैं? श्री कृष्ण की सीख",
+ "voice": "Charon",
+ "art": [
+  "art/scenes/07_storm.jpg",
+  "art/scenes/02_flute.jpg",
+  "art/scenes/05_arjuna_grief.jpg",
+  "art/scenes/08_vishvarupa.jpg",
+  "art/scenes/03_chariot.jpg",
+  "art/scenes/06_arjuna_rises.jpg"
+ ],
+ "hook": [
+  "काम",
+  "टालते हो?",
+  "श्री कृष्ण की सीख"
+ ],
+ "lines": [
+  {
+   "say": "क्या आप भी हर काम कल पर टाल देते हैं?",
+   "show": "क्या आप भी हर काम कल पर टाल देते हैं?",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "गीता में श्री कृष्ण कहते हैं:",
+   "show": "भगवद्गीता अध्याय 3, श्लोक 8\nकर्म शुरू करो",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "कर्म न करने से कर्म करना श्रेष्ठ है,",
+   "show": "कर्म न करने से कर्म करना श्रेष्ठ है,",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "बिना कर्म के तो शरीर का निर्वाह भी नहीं हो सकता।",
+   "show": "बिना कर्म के तो शरीर का निर्वाह भी नहीं हो सकता।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "पूरा पहाड़ मत देखिए, आज बस पहला कदम उठाइए।",
+   "show": "पूरा पहाड़ मत देखिए, आज बस पहला कदम उठाइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  },
+  {
+   "say": "आप आज कौन सा टला हुआ काम पूरा करेंगे? कमेंट में बताइए।",
+   "show": "आप आज कौन सा टला हुआ काम पूरा करेंगे? कमेंट में बताइए।",
+   "style": "gripping Hindi storyteller",
+   "shloka": false
+  }
+ ],
+ "caption": "काम टालते रहते हैं? श्री कृष्ण की सीख 🙏\nभगवद्गीता 3.8 | आप आज कौन सा टला हुआ काम पूरा करेंगे? कमेंट में बताइए।\n#BhagavadGita #Krishna #GitaGeek #Motivation #Shorts",
+ "tags": [
+  "Bhagavad Gita",
+  "Gita",
+  "Krishna",
+  "Shri Krishna",
+  "Gita Gyan",
+  "Krishna Motivation",
+  "Hindi Motivation",
+  "भगवद्गीता",
+  "श्री कृष्ण",
+  "गीता ज्ञान",
+  "Gita Geek",
+  "Shorts",
+  "Procrastination",
+  "Motivation",
+  "आलस",
+  "Gita 3.8"
+ ]
+}
