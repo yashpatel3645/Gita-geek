@@ -26,7 +26,10 @@ def youtube(ep, video):
     token = call("https://oauth2.googleapis.com/token", form(
         client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
         refresh_token=os.environ["YT_REFRESH_TOKEN"], grant_type="refresh_token"))[0]["access_token"]
-    meta = {"snippet": {"title": ep["title"][:100], "description": ep["caption"], "categoryId": "27",
+    title = ep["title"] + " | Bhagavad Gita"  # searchable English words
+    title = title if len(title) <= 100 else ep["title"][:100]
+    description = ep["caption"] + "\n\nShri Krishna's lessons from the Bhagavad Gita, in Hindi. Gita Gyan by Gita Geek."
+    meta = {"snippet": {"title": title, "description": description, "categoryId": "27",
                         "tags": ep["tags"], "defaultLanguage": "hi", "defaultAudioLanguage": "hi"},
             "status": {"privacyStatus": os.environ.get("YT_PRIVACY") or "public", "selfDeclaredMadeForKids": False,
                        "containsSyntheticMedia": True}}
