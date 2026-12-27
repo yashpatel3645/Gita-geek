@@ -16,6 +16,7 @@ Hindi Bhagavad Gita shorts for YouTube, Instagram and Facebook. The owner works 
 - Calm picture only: slow zoom and soft cross-fades. No flashes or shake.
 - A different picture on each line (`art` is a list). Pictures in `art/scenes/`, no text on them. Ask before paying for new ones.
 - Good, popular tags and all details filled on every upload. References must be accurate.
+- Every video has a cover thumbnail (`thumb.py`). Keep 3 a day until the page has more content, then move to 2 (owner, 27 Dec).
 - Follow `content/day04.json` as the template.
 
 ## Status, 25 Dec 2026

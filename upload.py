@@ -2,6 +2,7 @@
 import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 VIDEO = "out/video.mp4"
+THUMB = "out/thumb.jpg"  # made by thumb.py
 STORY = "out/story.mp4"  # made by story.py
 FB = "https://graph.facebook.com/v25.0"
 RUPLOAD = "https://rupload.facebook.com"
@@ -39,8 +40,26 @@ def youtube(ep, video):
                     "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(video))})
     result, _ = call(head["Location"], video, {"Content-Type": "video/mp4"}, "PUT")
     info = result.get("snippet", {})
+    set_thumbnail(result["id"], token)
     return (f"https://youtube.com/shorts/{result['id']} | channel: {info.get('channelTitle')} "
             f"({info.get('channelId')}) | {result.get('status', {}).get('privacyStatus')}")
+
+
+def set_thumbnail(video_id, token):
+    """Best effort: a missing thumbnail must never count as a failed upload."""
+    if not os.path.exists(THUMB):
+        return
+    image = open(THUMB, "rb").read()
+    for attempt in range(6):
+        time.sleep(30)  # YouTube accepts a Short's thumbnail only once it has processed the video
+        try:
+            call(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={video_id}&uploadType=media",
+                 image, {"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg"})
+            print("youtube thumbnail: set", flush=True)
+            return
+        except Exception as e:
+            problem = e
+    print(f"youtube thumbnail NOT set: {problem}", flush=True)
 
 
 def reel_caption(ep):
@@ -49,7 +68,7 @@ def reel_caption(ep):
 
 def instagram(ep, video, story=False):
     user, token = os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"]
-    fields = {"media_type": "STORIES"} if story else {"media_type": "REELS", "caption": reel_caption(ep)}
+    fields = {"media_type": "STORIES"} if story else {"media_type": "REELS", "caption": reel_caption(ep), "thumb_offset": "0"}
     box = call(f"{FB}/{user}/media", form(**fields, upload_type="resumable",
                                           is_ai_generated="true", access_token=token))[0]["id"]
     call(f"{RUPLOAD}/ig-api-upload/v25.0/{box}", video,

@@ -259,6 +259,8 @@ cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb2
        "-r", str(F), "-i", "-", "-i", "out/audio.wav", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
        "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-14:TP=-1.5", "-ar", "48000", "-c:a", "aac",
        "-shortest", "-movflags", "+faststart", "out/video.mp4"]
+subprocess.run([sys.executable, "thumb.py", sys.argv[1]], check=True)
+thumb = Image.open("out/thumb.jpg").convert("RGBA")
 p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 for n in range(int(T * F)):
     now = n / F
@@ -276,6 +278,8 @@ for n in range(int(T * F)):
     else:
         paste(im, brand, 140, 1)
         paste(im, cards[i], 1400, now - a)
+    if now < .8:  # open on the cover picture, then fade softly into the video
+        im = Image.blend(thumb, im, max(now - .5, 0) / .3)
     ImageDraw.Draw(im).rectangle((0, H - 14, W * now / T, H), fill=(255, 200, 40))
     p.stdin.write(im.convert("RGB").tobytes())
 p.stdin.close()
