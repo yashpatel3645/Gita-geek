@@ -14,6 +14,10 @@ on:
       timezone: "Europe/London"
     - cron: "59 15 * * *"  # backup if the one above is missed; skipped if it ran
       timezone: "Europe/London"
+    - cron: "43 17 * * *"  # late catch-up; skipped if the day's videos are already out
+      timezone: "Europe/London"
+    - cron: "7 21 * * *"  # late catch-up; skipped if the day's videos are already out
+      timezone: "Europe/London"
   workflow_dispatch:
     inputs:
       dry_run: {description: Make the video only and do not post, type: boolean, default: true}
@@ -61,7 +65,10 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y ffmpeg libraqm0 libfribidi0 && pip install -r requirements.txt
       - name: Make the video
         if: env.SKIP != 'yes'
-        run: python make.py "content/${EPISODE}.json" || (sleep 65 && python make.py "content/${EPISODE}.json")
+        run: |
+          # a video the owner has already approved is used as it is
+          if [ -f "ready/$EPISODE.mp4" ]; then mkdir -p out && cp "ready/$EPISODE.mp4" out/video.mp4 && python thumb.py "content/${EPISODE}.json"
+          else python make.py "content/${EPISODE}.json" || (sleep 65 && python make.py "content/${EPISODE}.json"); fi
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - if: env.SKIP != 'yes'

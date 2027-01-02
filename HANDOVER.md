@@ -35,3 +35,7 @@ Hindi Bhagavad Gita shorts for YouTube, Instagram and Facebook. The owner works 
 - 001 and 002 posted to all five places. YouTube custom thumbnail refused until the owner verifies the channel by phone.
 - A public 2 second test clip (youtube.com/shorts/julRNbCByrQ) was uploaded by mistake; owner asked to delete it.
 - Owner has not yet decided on adding glow/dust effects to Gita Geek. Do not change Gita Geek without a yes.
+
+### 2 Jan 2027, evening
+- Owner approved golden dust + spoken-word highlight for Gita Geek; now in `make.py` on main. Approved videos can be placed in `ready/<episode>.mp4`.
+- The repo is public, so Actions minutes are not limited. Keep it public. Missed posts come from GitHub's late timer; late catch-up times added.
