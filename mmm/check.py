@@ -1,5 +1,7 @@
 """Before the first post: names of the Meta accounts, and a 2 second PRIVATE upload to see which channel the key is for."""
-import subprocess, json, upload
+import os, subprocess, upload
+
+os.environ["YT_PRIVACY"] = "private"
 
 upload.check_meta()
 print("META OK")
