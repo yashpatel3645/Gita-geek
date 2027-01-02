@@ -23,3 +23,9 @@ Hindi Bhagavad Gita shorts for YouTube, Instagram and Facebook. The owner works 
 - Autopilot posts day13 onwards by itself. Episodes are written up to day56, about two weeks at 3 a day. Write more before about 9 Jan.
 - GitHub's timer is often late or misses runs. A missed slot can be posted by running `autopilot.yml` with `dry_run` false.
 - Not done yet: weekly long video, daily and weekly reports. Unconfirmed: whether the public can see Facebook posts.
+
+## Second channel: Mind Muscle Meld (rule from the owner, 2 Jan 2027)
+- Gita Geek and Mind Muscle Meld must NEVER mix. Keep separate content folders, workflows, posted lists and artwork.
+- Mind Muscle Meld uses only secrets starting `MMM_` for accounts (the Google client ID, secret and Gemini key are shared). Never fall back to a Gita Geek secret.
+- Before posting, check the Facebook Page and Instagram names are the right ones and stop if not. First YouTube upload private.
+- Keys tested 2 Jan (`check_mmm.py`, branch `claude/check-mmm`). `MMM_FB_PAGE_ID` has stray spaces: strip all values. Nothing posted yet.
