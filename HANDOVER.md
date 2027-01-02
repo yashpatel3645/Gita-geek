@@ -29,3 +29,9 @@ Hindi Bhagavad Gita shorts for YouTube, Instagram and Facebook. The owner works 
 - Mind Muscle Meld uses only secrets starting `MMM_` for accounts (the Google client ID, secret and Gemini key are shared). Never fall back to a Gita Geek secret.
 - Before posting, check the Facebook Page and Instagram names are the right ones and stop if not. First YouTube upload private.
 - Keys tested 2 Jan (`check_mmm.py`, branch `claude/check-mmm`). `MMM_FB_PAGE_ID` has stray spaces: strip all values. Nothing posted yet.
+
+### MMM status, 2 Jan 2027
+- Live: `mmm-autopilot.yml` posts 2 English + 1 Hindi a day (about 12:41, 14:41, 18:41 UK) from `mmm/queue/` (order in `mmm/posted.txt`). Written up to 023 (through 9 Jan); write more with `mmm/gen.py` format, hashtags fitted to each topic (5 max).
+- 001 and 002 posted to all five places. YouTube custom thumbnail refused until the owner verifies the channel by phone.
+- A public 2 second test clip (youtube.com/shorts/julRNbCByrQ) was uploaded by mistake; owner asked to delete it.
+- Owner has not yet decided on adding glow/dust effects to Gita Geek. Do not change Gita Geek without a yes.
