@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Plan your obstacle before it happens",
+ "thumb": [
+  "Plans keep",
+  "FAILING?"
+ ],
+ "description": "The if then plan that prepares you for the hard moment.",
+ "hashtags": [
+  "#Goals",
+  "#Habits",
+  "#Discipline",
+  "#Productivity",
+  "#Shorts"
+ ],
+ "tags": [
+  "implementation intentions",
+  "if then planning",
+  "goals",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "You plan to exercise, then it rains.",
+   "shape": "wave"
+  },
+  {
+   "say": "One surprise, and the whole plan is gone.",
+   "shape": "burst"
+  },
+  {
+   "say": "So decide your backup in advance.",
+   "shape": "bulb"
+  },
+  {
+   "say": "If it rains, then I'll stretch at home.",
+   "shape": "lock"
+  },
+  {
+   "say": "If I'm tired, then I'll do just two minutes.",
+   "shape": "clock"
+  },
+  {
+   "say": "The choice is already made.",
+   "shape": "stairs"
+  },
+  {
+   "say": "Write one for tonight, before you say",
+   "shape": "question"
+  }
+ ]
+}

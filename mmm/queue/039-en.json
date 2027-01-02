@@ -1,0 +1,59 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Gratitude that doesn't feel fake",
+ "thumb": [
+  "Feeling",
+  "FLAT?"
+ ],
+ "description": "Be specific: one small good moment from today.",
+ "hashtags": [
+  "#Gratitude",
+  "#Happiness",
+  "#Mindset",
+  "#SelfCare",
+  "#Shorts"
+ ],
+ "tags": [
+  "gratitude practice",
+  "journaling",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Thankful for family, health, home. And you feel nothing?",
+   "shape": "question"
+  },
+  {
+   "say": "Big general words can go numb.",
+   "shape": "lock"
+  },
+  {
+   "say": "Pick one tiny moment from today.",
+   "shape": "bulb"
+  },
+  {
+   "say": "The first sip of tea. A message from a friend.",
+   "shape": "heart"
+  },
+  {
+   "say": "Picture it for ten seconds.",
+   "shape": "sun"
+  },
+  {
+   "say": "Small and specific feels more real.",
+   "shape": "wave"
+  },
+  {
+   "say": "Try it tonight, especially if",
+   "shape": "moon"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "छोटी बात पर तनाव? 5-5-5 नियम",
+ "thumb": [
+  "छोटी बात",
+  "बड़ा तनाव?"
+ ],
+ "description": "खुद से तीन सवाल पूछें और बात को सही आकार में देखें।",
+ "hashtags": [
+  "#StressRelief",
+  "#MindTraining",
+  "#Mindset",
+  "#MentalPeace",
+  "#Shorts"
+ ],
+ "tags": [
+  "stress management",
+  "तनाव कम करें",
+  "5 5 5 rule",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "कोई छोटी बात पूरा दिन खराब कर देती है?",
+   "shape": "burst"
+  },
+  {
+   "say": "उस पल वह बात बहुत बड़ी लगती है।",
+   "shape": "warning"
+  },
+  {
+   "say": "खुद से पूछिए: पाँच दिन बाद ये मायने रखेगी?",
+   "shape": "clock"
+  },
+  {
+   "say": "पाँच महीने बाद? पाँच साल बाद?",
+   "shape": "hourglass"
+  },
+  {
+   "say": "अगर नहीं, तो उसे पूरा दिन मत दीजिए।",
+   "shape": "bulb"
+  },
+  {
+   "say": "लंबी साँस छोड़िए, और आगे बढ़िए।",
+   "shape": "breathe"
+  },
+  {
+   "say": "और अगली बार मन भारी हो, तो पहले पूछिए कि",
+   "shape": "question"
+  }
+ ]
+}

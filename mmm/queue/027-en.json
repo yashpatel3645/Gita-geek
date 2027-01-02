@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Why deadlines suddenly give you focus",
+ "thumb": [
+  "Last minute",
+  "HERO?"
+ ],
+ "description": "Pressure narrows attention. You can use smaller deadlines.",
+ "hashtags": [
+  "#Productivity",
+  "#Focus",
+  "#TimeManagement",
+  "#Psychology",
+  "#Shorts"
+ ],
+ "tags": [
+  "deadline",
+  "last minute",
+  "parkinson's law",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "A week to do it, and you start the night before.",
+   "shape": "moon"
+  },
+  {
+   "say": "With lots of time, a task can feel unreal.",
+   "shape": "hourglass"
+  },
+  {
+   "say": "Close to the deadline, it's suddenly urgent.",
+   "shape": "warning"
+  },
+  {
+   "say": "So make smaller deadlines yourself.",
+   "shape": "stairs"
+  },
+  {
+   "say": "Set a timer for twenty minutes.",
+   "shape": "clock"
+  },
+  {
+   "say": "Tell a friend what you'll finish today.",
+   "shape": "bulb"
+  },
+  {
+   "say": "Or you'll be rushing again, wondering why",
+   "shape": "question"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Why small wins matter more than you think",
+ "thumb": [
+  "Tiny win",
+  "BIG EFFECT"
+ ],
+ "description": "Noticing progress helps you keep going.",
+ "hashtags": [
+  "#Motivation",
+  "#Progress",
+  "#Habits",
+  "#Mindset",
+  "#Shorts"
+ ],
+ "tags": [
+  "small wins",
+  "progress",
+  "motivation",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Big goals can make you feel you're getting nowhere.",
+   "shape": "hourglass"
+  },
+  {
+   "say": "But progress is often too small to notice.",
+   "shape": "question"
+  },
+  {
+   "say": "So write down one thing you finished today.",
+   "shape": "bulb"
+  },
+  {
+   "say": "Made the bed. Sent the email. Took the walk.",
+   "shape": "sun"
+  },
+  {
+   "say": "Seeing progress can give you a lift.",
+   "shape": "heart"
+  },
+  {
+   "say": "And that lift helps you do the next one.",
+   "shape": "stairs"
+  },
+  {
+   "say": "So when you feel stuck, count your wins, because",
+   "shape": "loop"
+  }
+ ]
+}

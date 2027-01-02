@@ -1,0 +1,59 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Why a song gets stuck in your head",
+ "thumb": [
+  "Song on",
+  "LOOP?"
+ ],
+ "description": "Earworms are common. Here are gentle ways to move on.",
+ "hashtags": [
+  "#BrainFacts",
+  "#Earworm",
+  "#Psychology",
+  "#DidYouKnow",
+  "#Shorts"
+ ],
+ "tags": [
+  "earworm",
+  "song stuck in head",
+  "brain facts",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "One line of a song, again and again.",
+   "shape": "loop"
+  },
+  {
+   "say": "Catchy, simple tunes are easy for the brain to repeat.",
+   "shape": "wave"
+  },
+  {
+   "say": "Fighting it can keep it going.",
+   "shape": "burst"
+  },
+  {
+   "say": "Some people listen to the whole song through.",
+   "shape": "bell"
+  },
+  {
+   "say": "Others do a puzzle or have a chat.",
+   "shape": "brain"
+  },
+  {
+   "say": "Or just let it play, and stop minding.",
+   "shape": "breathe"
+  },
+  {
+   "say": "And if it's back already, that's because",
+   "shape": "question"
+  }
+ ]
+}

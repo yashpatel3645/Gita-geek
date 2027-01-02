@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Why your phone pulls you even when silent",
+ "thumb": [
+  "Phone",
+  "WATCHING?"
+ ],
+ "description": "Keeping it out of sight can make focusing easier.",
+ "hashtags": [
+  "#Focus",
+  "#DigitalDetox",
+  "#Study",
+  "#Productivity",
+  "#Shorts"
+ ],
+ "tags": [
+  "deep work",
+  "phone distraction",
+  "study tips",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Your phone is silent, face down, right next to you.",
+   "shape": "phone"
+  },
+  {
+   "say": "Part of you may still be waiting for it.",
+   "shape": "question"
+  },
+  {
+   "say": "A little attention goes to not checking it.",
+   "shape": "brain"
+  },
+  {
+   "say": "So move it to another room.",
+   "shape": "lock"
+  },
+  {
+   "say": "Out of sight makes the choice easier.",
+   "shape": "bulb"
+  },
+  {
+   "say": "Try one focused session of twenty five minutes.",
+   "shape": "clock"
+  },
+  {
+   "say": "Then notice what happens when",
+   "shape": "bell"
+  }
+ ]
+}

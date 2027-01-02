@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Talk to yourself like a friend",
+ "thumb": [
+  "Too hard on",
+  "YOURSELF?"
+ ],
+ "description": "Using your own name can help you step back from a problem.",
+ "hashtags": [
+  "#SelfTalk",
+  "#SelfCompassion",
+  "#Mindset",
+  "#Psychology",
+  "#Shorts"
+ ],
+ "tags": [
+  "self talk",
+  "self compassion",
+  "distanced self talk",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "When you mess up, how do you talk to yourself?",
+   "shape": "question"
+  },
+  {
+   "say": "Often far more harshly than to a friend.",
+   "shape": "warning"
+  },
+  {
+   "say": "Try using your own name.",
+   "shape": "bulb"
+  },
+  {
+   "say": "Ask: what does Sam need to do next?",
+   "shape": "brain"
+  },
+  {
+   "say": "Use your name instead of Sam.",
+   "shape": "loop"
+  },
+  {
+   "say": "That small distance can help you think clearly.",
+   "shape": "wave"
+  },
+  {
+   "say": "Be kind next time, especially when",
+   "shape": "heart"
+  }
+ ]
+}

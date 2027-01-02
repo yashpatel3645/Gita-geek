@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Look far away to rest your eyes",
+ "thumb": [
+  "Screen",
+  "TIRED?"
+ ],
+ "description": "The 20 20 20 habit for long screen days.",
+ "hashtags": [
+  "#EyeCare",
+  "#ScreenTime",
+  "#Wellness",
+  "#HealthyHabits",
+  "#Shorts"
+ ],
+ "tags": [
+  "20 20 20 rule",
+  "eye strain",
+  "screen break",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Hours on a screen, and your eyes feel heavy.",
+   "shape": "eye"
+  },
+  {
+   "say": "We tend to blink less while staring.",
+   "shape": "lock"
+  },
+  {
+   "say": "Every twenty minutes, look up.",
+   "shape": "clock"
+  },
+  {
+   "say": "Find something about twenty feet away.",
+   "shape": "sun"
+  },
+  {
+   "say": "Watch it for twenty seconds, and blink.",
+   "shape": "wave"
+  },
+  {
+   "say": "If the trouble continues, see an optician.",
+   "shape": "heart"
+  },
+  {
+   "say": "Start now, before you forget that",
+   "shape": "loop"
+  }
+ ]
+}

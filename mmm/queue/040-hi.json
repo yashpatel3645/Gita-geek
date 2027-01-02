@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "काम टालने का असली कारण",
+ "thumb": [
+  "काम क्यों",
+  "टलता है?"
+ ],
+ "description": "टालना अक्सर आलस नहीं, उस काम से जुड़ी बेचैनी होती है।",
+ "hashtags": [
+  "#Procrastination",
+  "#Productivity",
+  "#MindTraining",
+  "#Motivation",
+  "#Shorts"
+ ],
+ "tags": [
+  "टालमटोल",
+  "procrastination in Hindi",
+  "आलस कैसे दूर करें",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "जो काम ज़रूरी है, वही सबसे ज़्यादा टलता है?",
+   "shape": "question"
+  },
+  {
+   "say": "अक्सर ये आलस नहीं, बेचैनी होती है।",
+   "shape": "wave"
+  },
+  {
+   "say": "काम बड़ा या मुश्किल लगता है, तो मन बचता है।",
+   "shape": "warning"
+  },
+  {
+   "say": "काम का सबसे आसान हिस्सा चुनिए।",
+   "shape": "bulb"
+  },
+  {
+   "say": "सिर्फ़ पाँच मिनट के लिए शुरू करिए।",
+   "shape": "clock"
+  },
+  {
+   "say": "शुरू होते ही डर अक्सर छोटा हो जाता है।",
+   "shape": "stairs"
+  },
+  {
+   "say": "और अगली बार टालने का मन हो, तो सोचिए कि",
+   "shape": "brain"
+  }
+ ]
+}

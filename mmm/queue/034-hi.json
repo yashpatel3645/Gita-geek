@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "थकान में बड़ा फ़ैसला मत लें",
+ "thumb": [
+  "थके हुए",
+  "फ़ैसला?"
+ ],
+ "description": "भूख, गुस्सा या थकान में लिए फ़ैसले बाद में खटक सकते हैं।",
+ "hashtags": [
+  "#DecisionMaking",
+  "#SelfControl",
+  "#MindTraining",
+  "#LifeTips",
+  "#Shorts"
+ ],
+ "tags": [
+  "decision making",
+  "सही फ़ैसला",
+  "HALT",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "रात को लिया फ़ैसला, सुबह गलत लगा?",
+   "shape": "moon"
+  },
+  {
+   "say": "थका हुआ मन जल्दी वाला रास्ता चुनता है।",
+   "shape": "hourglass"
+  },
+  {
+   "say": "रुककर पूछिए: क्या मैं भूखा या गुस्से में हूँ?",
+   "shape": "question"
+  },
+  {
+   "say": "क्या मैं अकेला या बहुत थका हूँ?",
+   "shape": "heart"
+  },
+  {
+   "say": "अगर हाँ, तो फ़ैसला कल पर रखिए।",
+   "shape": "lock"
+  },
+  {
+   "say": "पहले खाइए, आराम करिए, फिर सोचिए।",
+   "shape": "sun"
+  },
+  {
+   "say": "और जब जल्दी मचे, तो याद करिए कि",
+   "shape": "clock"
+  }
+ ]
+}

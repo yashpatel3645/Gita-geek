@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "ना कहना क्यों मुश्किल लगता है?",
+ "thumb": [
+  "ना कहना",
+  "मुश्किल?"
+ ],
+ "description": "विनम्रता से मना करने का आसान तरीका।",
+ "hashtags": [
+  "#Boundaries",
+  "#SelfRespect",
+  "#MindTraining",
+  "#Confidence",
+  "#Shorts"
+ ],
+ "tags": [
+  "ना कैसे कहें",
+  "people pleasing",
+  "आत्मसम्मान",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "मन कहता है ना, पर मुँह से निकलता है हाँ?",
+   "shape": "question"
+  },
+  {
+   "say": "हमें डर होता है कि सामने वाला बुरा मान जाएगा।",
+   "shape": "heart"
+  },
+  {
+   "say": "और फिर अपना ही समय और चैन चला जाता है।",
+   "shape": "hourglass"
+  },
+  {
+   "say": "तुरंत जवाब मत दीजिए।",
+   "shape": "lock"
+  },
+  {
+   "say": "कहिए: मैं देखकर बताता हूँ।",
+   "shape": "clock"
+  },
+  {
+   "say": "मना करना हो, तो प्यार से और साफ़ कहिए।",
+   "shape": "bulb"
+  },
+  {
+   "say": "क्योंकि हर बार हाँ कहने से होता ये है कि",
+   "shape": "burst"
+  }
+ ]
+}

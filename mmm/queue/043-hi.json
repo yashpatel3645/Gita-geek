@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "मन भारी हो तो ये करें",
+ "thumb": [
+  "मन",
+  "भारी है?"
+ ],
+ "description": "लिखकर मन हल्का करने का आसान तरीका।",
+ "hashtags": [
+  "#Journaling",
+  "#MentalPeace",
+  "#MindTraining",
+  "#SelfCare",
+  "#Shorts"
+ ],
+ "tags": [
+  "journaling in Hindi",
+  "मन हल्का कैसे करें",
+  "डायरी",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "कुछ बातें मन में घूमती रहती हैं, कही नहीं जातीं?",
+   "shape": "loop"
+  },
+  {
+   "say": "अंदर रखी बात और उलझ सकती है।",
+   "shape": "lock"
+  },
+  {
+   "say": "पाँच मिनट के लिए कागज़ और कलम लीजिए।",
+   "shape": "clock"
+  },
+  {
+   "say": "जो मन में आए, बिना सुधारे लिखिए।",
+   "shape": "wave"
+  },
+  {
+   "say": "किसी को दिखाना ज़रूरी नहीं।",
+   "shape": "bulb"
+  },
+  {
+   "say": "अगर बोझ बना रहे, तो किसी भरोसेमंद से बात करिए।",
+   "shape": "heart"
+  },
+  {
+   "say": "और जब मन फिर भरने लगे, तो याद रखिए कि",
+   "shape": "question"
+  }
+ ]
+}

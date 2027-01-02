@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Why one more episode is so hard to resist",
+ "thumb": [
+  "Just one",
+  "MORE?"
+ ],
+ "description": "Why autoplay and cliffhangers keep you watching past bedtime.",
+ "hashtags": [
+  "#Psychology",
+  "#SleepHygiene",
+  "#SelfControl",
+  "#DigitalWellbeing",
+  "#Shorts"
+ ],
+ "tags": [
+  "binge watching",
+  "cliffhanger",
+  "self control",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "You said one episode. Now it's two in the morning.",
+   "shape": "clock"
+  },
+  {
+   "say": "Stories leave questions open on purpose.",
+   "shape": "question"
+  },
+  {
+   "say": "And your mind wants those questions closed.",
+   "shape": "lock"
+  },
+  {
+   "say": "Autoplay removes the moment where you'd choose.",
+   "shape": "loop"
+  },
+  {
+   "say": "So turn autoplay off tonight.",
+   "shape": "phone"
+  },
+  {
+   "say": "Stop in the middle, not at the cliffhanger.",
+   "shape": "bulb"
+  },
+  {
+   "say": "Or you'll find yourself saying, just because",
+   "shape": "moon"
+  }
+ ]
+}

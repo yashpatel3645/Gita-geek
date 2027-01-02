@@ -1,0 +1,59 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Why a quiet minute feels so uncomfortable",
+ "thumb": [
+  "Can't sit",
+  "STILL?"
+ ],
+ "description": "Practising a little stillness can make it easier.",
+ "hashtags": [
+  "#Mindfulness",
+  "#Meditation",
+  "#Stillness",
+  "#MentalWellness",
+  "#Shorts"
+ ],
+ "tags": [
+  "meditation for beginners",
+  "boredom",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Try sitting still with nothing to do.",
+   "shape": "clock"
+  },
+  {
+   "say": "Within seconds, you want to grab something.",
+   "shape": "phone"
+  },
+  {
+   "say": "That restless feeling isn't a failure.",
+   "shape": "heart"
+  },
+  {
+   "say": "Your mind is used to constant noise.",
+   "shape": "burst"
+  },
+  {
+   "say": "Start with just one minute.",
+   "shape": "hourglass"
+  },
+  {
+   "say": "Notice your breath, and let thoughts pass.",
+   "shape": "breathe"
+  },
+  {
+   "say": "And when you want to escape, notice that",
+   "shape": "loop"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "दूसरे क्या सोचेंगे? ये सुनिए",
+ "thumb": [
+  "लोग क्या",
+  "कहेंगे?"
+ ],
+ "description": "दूसरों की राय का डर कम करने का आसान तरीका।",
+ "hashtags": [
+  "#Confidence",
+  "#SelfBelief",
+  "#MindTraining",
+  "#Motivation",
+  "#Shorts"
+ ],
+ "tags": [
+  "log kya kahenge",
+  "आत्मविश्वास",
+  "confidence",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "कुछ नया करने से पहले, लोग क्या कहेंगे, ये डर आता है?",
+   "shape": "warning"
+  },
+  {
+   "say": "हमें लगता है सबकी नज़र हम पर है।",
+   "shape": "sun"
+  },
+  {
+   "say": "सच तो ये है, हर कोई अपनी फ़िक्र में लगा है।",
+   "shape": "phone"
+  },
+  {
+   "say": "जो आपको जानते हैं, उनकी सच्ची राय लीजिए।",
+   "shape": "heart"
+  },
+  {
+   "say": "बाकी शोर को जाने दीजिए।",
+   "shape": "wave"
+  },
+  {
+   "say": "आज एक छोटा कदम उठाइए।",
+   "shape": "stairs"
+  },
+  {
+   "say": "और जब डर फिर पूछे, तो याद रखिए कि",
+   "shape": "question"
+  }
+ ]
+}

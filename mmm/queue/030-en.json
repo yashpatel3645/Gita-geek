@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Relax your jaw right now",
+ "thumb": [
+  "Check your",
+  "JAW"
+ ],
+ "description": "Stress often hides in your face and shoulders.",
+ "hashtags": [
+  "#StressRelief",
+  "#BodyScan",
+  "#Relaxation",
+  "#Yoga",
+  "#Shorts"
+ ],
+ "tags": [
+  "body scan",
+  "tension",
+  "jaw clenching",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Quick check: are your teeth pressed together?",
+   "shape": "warning"
+  },
+  {
+   "say": "Are your shoulders up near your ears?",
+   "shape": "question"
+  },
+  {
+   "say": "Stress often sits in the body unnoticed.",
+   "shape": "lock"
+  },
+  {
+   "say": "Let your tongue rest and your jaw drop slightly.",
+   "shape": "wave"
+  },
+  {
+   "say": "Roll your shoulders back, slowly.",
+   "shape": "loop"
+  },
+  {
+   "say": "Take one long breath out.",
+   "shape": "breathe"
+  },
+  {
+   "say": "Do it again whenever you catch",
+   "shape": "clock"
+  }
+ ]
+}

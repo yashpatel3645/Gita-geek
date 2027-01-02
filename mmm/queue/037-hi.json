@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "अच्छी आदत कैसे बनाएँ?",
+ "thumb": [
+  "आदत",
+  "टूट जाती?"
+ ],
+ "description": "पुरानी आदत के साथ नई आदत जोड़ने का तरीका।",
+ "hashtags": [
+  "#Habits",
+  "#Discipline",
+  "#MindTraining",
+  "#SelfImprovement",
+  "#Shorts"
+ ],
+ "tags": [
+  "आदत कैसे बनाएं",
+  "habit stacking",
+  "अनुशासन",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "नई आदत दो दिन चलती है, फिर छूट जाती है?",
+   "shape": "question"
+  },
+  {
+   "say": "अक्सर हम बस याद के भरोसे रहते हैं।",
+   "shape": "brain"
+  },
+  {
+   "say": "नई आदत को किसी पुरानी आदत से जोड़िए।",
+   "shape": "loop"
+  },
+  {
+   "say": "जैसे: चाय के बाद, एक पन्ना पढ़ूँगा।",
+   "shape": "bulb"
+  },
+  {
+   "say": "शुरुआत बहुत छोटी रखिए।",
+   "shape": "stairs"
+  },
+  {
+   "say": "एक दिन छूटे, तो अगले दिन फिर शुरू करिए।",
+   "shape": "sun"
+  },
+  {
+   "say": "और जब मन न करे, तो याद रखिए कि",
+   "shape": "lock"
+  }
+ ]
+}

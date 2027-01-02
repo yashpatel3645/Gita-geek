@@ -1,0 +1,59 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Put your feeling into words",
+ "thumb": [
+  "Big feeling?",
+  "NAME IT"
+ ],
+ "description": "Naming an emotion can make it easier to handle.",
+ "hashtags": [
+  "#Emotions",
+  "#MentalHealth",
+  "#Mindfulness",
+  "#SelfAwareness",
+  "#Shorts"
+ ],
+ "tags": [
+  "emotional intelligence",
+  "name it to tame it",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Something feels off, but you can't say what.",
+   "shape": "question"
+  },
+  {
+   "say": "So it colours everything you do.",
+   "shape": "wave"
+  },
+  {
+   "say": "Pause and pick one word for it.",
+   "shape": "lock"
+  },
+  {
+   "say": "Angry? Worried? Lonely? Tired?",
+   "shape": "heart"
+  },
+  {
+   "say": "A named feeling is often easier to handle.",
+   "shape": "bulb"
+  },
+  {
+   "say": "Then ask what it needs from you.",
+   "shape": "brain"
+  },
+  {
+   "say": "Try it the next time you notice",
+   "shape": "loop"
+  }
+ ]
+}

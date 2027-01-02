@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "One question before you react",
+ "thumb": [
+  "Wait",
+  "BEFORE REPLY"
+ ],
+ "description": "A short pause that can save an argument.",
+ "hashtags": [
+  "#Communication",
+  "#Relationships",
+  "#SelfControl",
+  "#Psychology",
+  "#Shorts"
+ ],
+ "tags": [
+  "conflict",
+  "communication skills",
+  "pause before reacting",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "A message annoys you, and your thumbs start typing.",
+   "shape": "phone"
+  },
+  {
+   "say": "In that moment, you may read the worst into it.",
+   "shape": "warning"
+  },
+  {
+   "say": "Ask: what else could they have meant?",
+   "shape": "question"
+  },
+  {
+   "say": "Maybe they're rushed, tired or worried.",
+   "shape": "clock"
+  },
+  {
+   "say": "Wait ten minutes before you answer.",
+   "shape": "hourglass"
+  },
+  {
+   "say": "Then reply to the person, not the anger.",
+   "shape": "heart"
+  },
+  {
+   "say": "You'll be glad next time when",
+   "shape": "burst"
+  }
+ ]
+}
