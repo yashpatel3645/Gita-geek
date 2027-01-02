@@ -1,0 +1,28 @@
+name: Make Mind Muscle Meld samples
+# Makes videos only. Posts nothing. Uses no Gita Geek account keys.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg libraqm0 libfribidi0 && pip install -r requirements.txt
+      - name: Make the samples
+        run: |
+          python mmm/make.py mmm/content/sample-en.json
+          sleep 25
+          python mmm/make.py mmm/content/sample-hi.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Put them on the mmm-preview branch
+        run: |
+          mkdir /tmp/p && cp out/sample-*.mp4 /tmp/p/ && cd /tmp/p
+          git init -q && git checkout -q -b mmm-preview && git add . && git -c user.name=mmm -c user.email=actions@users.noreply.github.com commit -qm samples
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" mmm-preview

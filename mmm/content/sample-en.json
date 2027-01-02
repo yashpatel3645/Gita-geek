@@ -1,0 +1,9 @@
+{"lang": "en", "voice": "Kore", "lines": [
+ {"say": "Your brain does this at night, and you barely notice.", "shape": "moon"},
+ {"say": "It grabs one embarrassing moment, and hits replay.", "shape": "loop"},
+ {"say": "It treats it like a warning, something you must fix.", "shape": "warning"},
+ {"say": "And the harder you push it away, the louder it often gets.", "shape": "burst"},
+ {"say": "So don't fight it. Name it: that's just embarrassment.", "shape": "brain"},
+ {"say": "Then breathe in, and breathe out, even slower.", "shape": "breathe"},
+ {"say": "And if you're still awake tonight, it's probably because", "shape": "eye"}
+]}
