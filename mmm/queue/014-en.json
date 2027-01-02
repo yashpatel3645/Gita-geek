@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Feeling nervous? Call it excitement",
+ "thumb": [
+  "Nervous?",
+  "FLIP IT"
+ ],
+ "description": "A small change in words before an interview, exam or talk.",
+ "hashtags": [
+  "#Confidence",
+  "#Nervousness",
+  "#Mindset",
+  "#PublicSpeaking",
+  "#Shorts"
+ ],
+ "tags": [
+  "public speaking",
+  "interview nerves",
+  "confidence",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Your heart is racing before something important.",
+   "shape": "heart"
+  },
+  {
+   "say": "You tell yourself to calm down, but it's hard.",
+   "shape": "warning"
+  },
+  {
+   "say": "Here's the thing: excitement feels very similar.",
+   "shape": "burst"
+  },
+  {
+   "say": "So say out loud: I'm excited.",
+   "shape": "sun"
+  },
+  {
+   "say": "You're not fighting your body. You're steering it.",
+   "shape": "stairs"
+  },
+  {
+   "say": "Then focus on the first thing you'll do.",
+   "shape": "bulb"
+  },
+  {
+   "say": "Try it the next time",
+   "shape": "heart"
+  }
+ ]
+}

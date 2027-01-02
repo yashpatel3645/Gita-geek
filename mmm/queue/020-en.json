@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Why a messy desk can drain your focus",
+ "thumb": [
+  "Messy desk",
+  "BUSY MIND"
+ ],
+ "description": "Clear one small space and make it easier to start.",
+ "hashtags": [
+  "#Focus",
+  "#Declutter",
+  "#Productivity",
+  "#Mindset",
+  "#Shorts"
+ ],
+ "tags": [
+  "declutter",
+  "study desk",
+  "focus tips",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Look at your desk. How many things are asking for attention?",
+   "shape": "question"
+  },
+  {
+   "say": "Every item can be a small distraction.",
+   "shape": "burst"
+  },
+  {
+   "say": "You don't need to clean the whole room.",
+   "shape": "stairs"
+  },
+  {
+   "say": "Clear just the space in front of you.",
+   "shape": "bulb"
+  },
+  {
+   "say": "Put your phone out of sight.",
+   "shape": "phone"
+  },
+  {
+   "say": "Keep only what this task needs.",
+   "shape": "lock"
+  },
+  {
+   "say": "A calmer desk makes it easier when",
+   "shape": "brain"
+  }
+ ]
+}

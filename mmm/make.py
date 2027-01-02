@@ -195,6 +195,47 @@ def shape(kind):
         ring(c, y - 150, 190, 85, 180, 400)
         d.line((c + 150, y - 30, c, y + 80, c, y + 150), fill=255, width=85, joint="curve")
         dot(c, y + 300, 60)
+    elif kind == "heart":
+        pts = [(c + 21 * 16 * math.sin(k / 50) ** 3, y - 21 * (13 * math.cos(k / 50) - 5 * math.cos(2 * k / 50)
+               - 2 * math.cos(3 * k / 50) - math.cos(4 * k / 50))) for k in range(316)]
+        d.line(pts, fill=255, width=52, joint="curve")
+    elif kind == "clock":
+        ring(c, y, 330, 48)
+        d.line((c, y - 220, c, y, c + 150, y + 90), fill=255, width=44, joint="curve")
+        for k in range(12):
+            dot(c + 260 * math.cos(k * math.tau / 12), y + 260 * math.sin(k * math.tau / 12), 14)
+    elif kind == "bulb":
+        ring(c, y - 100, 235, 40)
+        for k, half in enumerate([110, 95, 70]):
+            d.rounded_rectangle((c - half, y + 165 + k * 60, c + half, y + 200 + k * 60), 17, fill=255)
+        d.line((c - 70, y - 100, c - 25, y - 40, c + 25, y - 100, c + 70, y - 40), fill=255, width=22)
+    elif kind == "wave":
+        for k in range(3):
+            d.line([(x, y - 170 + k * 170 + 55 * math.sin(x / 75 + k)) for x in range(150, 931, 10)],
+                   fill=255, width=40, joint="curve")
+    elif kind == "stairs":
+        d.line((150, y + 300, 330, y + 300, 330, y + 130, 520, y + 130, 520, y - 40, 710, y - 40, 710, y - 210,
+                920, y - 210), fill=255, width=55, joint="curve")
+        dot(810, y - 310, 55)
+    elif kind == "lock":
+        d.rounded_rectangle((c - 240, y - 40, c + 240, y + 330), 60, outline=255, width=50)
+        ring(c, y - 120, 165, 50, 180, 360)
+        d.line((c - 140, y - 120, c - 140, y - 40), fill=255, width=50)
+        d.line((c + 140, y - 120, c + 140, y - 40), fill=255, width=50)
+        dot(c, y + 120, 50)
+        d.line((c, y + 120, c, y + 220), fill=255, width=36)
+    elif kind == "sun":
+        dot(c, y, 170)
+        for k in range(12):
+            a = k * math.tau / 12
+            d.line((c + 240 * math.cos(a), y + 240 * math.sin(a), c + 370 * math.cos(a), y + 370 * math.sin(a)),
+                   fill=255, width=36)
+    elif kind == "hourglass":
+        d.line((c - 220, y - 340, c + 220, y - 340), fill=255, width=55)
+        d.line((c - 220, y + 340, c + 220, y + 340), fill=255, width=55)
+        d.line((c - 190, y - 320, c + 190, y + 320), fill=255, width=40)
+        d.line((c + 190, y - 320, c - 190, y + 320), fill=255, width=40)
+        d.polygon([(c - 120, y + 320), (c + 120, y + 320), (c, y + 130)], fill=255)
     ys, xs = np.nonzero(np.asarray(m) > 128)
     pick = rng.choice(len(xs), DOTS, replace=len(xs) < DOTS)
     p = np.stack([xs[pick], ys[pick]], 1).astype(float) + rng.uniform(-1.5, 1.5, (DOTS, 2))
@@ -205,7 +246,9 @@ def shape(kind):
 shapes = [shape(l["shape"]) for l in lines]
 COL = {"moon": (120, 170, 255), "loop": (180, 120, 255), "warning": (255, 170, 60), "burst": (255, 85, 95),
        "brain": (80, 225, 210), "breathe": (110, 235, 160), "eye": (150, 160, 255), "phone": (80, 200, 255),
-       "bell": (255, 190, 70), "question": (230, 110, 230)}
+       "bell": (255, 190, 70), "question": (230, 110, 230), "heart": (255, 100, 140), "clock": (130, 190, 255),
+       "bulb": (255, 215, 80), "wave": (90, 200, 250), "stairs": (140, 230, 120), "lock": (200, 150, 255),
+       "sun": (255, 165, 70), "hourglass": (235, 190, 120)}
 colours = [np.array(COL[l["shape"]], float) for l in lines]
 phase = rng.uniform(0, math.tau, DOTS)
 size = rng.uniform(.5, 1.0, DOTS)

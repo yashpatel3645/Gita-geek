@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Why you say yes when you mean no",
+ "thumb": [
+  "Can't say",
+  "NO?"
+ ],
+ "description": "A simple pause that stops you agreeing too quickly.",
+ "hashtags": [
+  "#Boundaries",
+  "#PeoplePleaser",
+  "#Psychology",
+  "#SelfRespect",
+  "#Shorts"
+ ],
+ "tags": [
+  "people pleasing",
+  "how to say no",
+  "boundaries",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Someone asks for a favour, and you say yes instantly.",
+   "shape": "question"
+  },
+  {
+   "say": "A second later, you wish you hadn't.",
+   "shape": "warning"
+  },
+  {
+   "say": "Often we're scared of disappointing people.",
+   "shape": "heart"
+  },
+  {
+   "say": "So buy yourself some time.",
+   "shape": "clock"
+  },
+  {
+   "say": "Say: let me check, and I'll tell you.",
+   "shape": "lock"
+  },
+  {
+   "say": "Then decide what you can really give.",
+   "shape": "bulb"
+  },
+  {
+   "say": "Use it the next time you feel",
+   "shape": "loop"
+  }
+ ]
+}

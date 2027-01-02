@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "आप बार-बार फ़ोन क्यों उठाते हैं?",
+ "thumb": [
+  "बार-बार",
+  "फ़ोन क्यों?"
+ ],
+ "description": "बिना सोचे फ़ोन उठाने की आदत क्यों बनती है, और उसे कैसे रोकें।",
+ "hashtags": [
+  "#PhoneAddiction",
+  "#DigitalDetox",
+  "#MindTraining",
+  "#HindiFacts",
+  "#Shorts"
+ ],
+ "tags": [
+  "phone addiction",
+  "digital detox",
+  "फ़ोन की आदत",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "आपका दिमाग, बिना पूछे आपसे ये करवाता है।",
+   "shape": "brain"
+  },
+  {
+   "say": "आप फ़ोन उठा लेते हैं, और पता भी नहीं चलता क्यों।",
+   "shape": "phone"
+  },
+  {
+   "say": "दिमाग ने सीख लिया है, कि शायद कुछ नया मिलेगा।",
+   "shape": "bell"
+  },
+  {
+   "say": "कभी मिलता है, कभी नहीं, और यही शायद आपको खींचता है।",
+   "shape": "question"
+  },
+  {
+   "say": "अगली बार रुकिए, और पूछिए: मुझे अभी क्या चाहिए?",
+   "shape": "breathe"
+  },
+  {
+   "say": "फ़ोन को थोड़ी दूर रखिए, और फ़र्क देखिए।",
+   "shape": "phone"
+  },
+  {
+   "say": "और अगर फ़ोन फिर अपने आप हाथ में आए, तो समझिए कि",
+   "shape": "loop"
+  }
+ ]
+}

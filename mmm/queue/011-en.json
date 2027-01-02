@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Why walking helps when you feel stuck",
+ "thumb": [
+  "Mind",
+  "STUCK?"
+ ],
+ "description": "A short walk can give a tired mind room to think.",
+ "hashtags": [
+  "#Walking",
+  "#MentalWellness",
+  "#Focus",
+  "#Creativity",
+  "#Shorts"
+ ],
+ "tags": [
+  "walking benefits",
+  "brain fog",
+  "clear your mind",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Stuck on a problem? Staring harder may not help.",
+   "shape": "lock"
+  },
+  {
+   "say": "Your attention gets tired, and thoughts go in circles.",
+   "shape": "loop"
+  },
+  {
+   "say": "Stand up and walk for ten minutes.",
+   "shape": "stairs"
+  },
+  {
+   "say": "No headphones. Just look around.",
+   "shape": "sun"
+  },
+  {
+   "say": "Your mind gets room to wander.",
+   "shape": "wave"
+  },
+  {
+   "say": "That's often when a new idea appears.",
+   "shape": "bulb"
+  },
+  {
+   "say": "So before you give up on it, think about why",
+   "shape": "question"
+  }
+ ]
+}

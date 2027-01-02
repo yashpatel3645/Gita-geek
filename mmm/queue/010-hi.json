@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "सुबह उठते ही फ़ोन? ये आदत बदलें",
+ "thumb": [
+  "सुबह सबसे",
+  "पहले फ़ोन?"
+ ],
+ "description": "दिन की शुरुआत शांत तरीके से करने की आसान आदत।",
+ "hashtags": [
+  "#MorningRoutine",
+  "#DigitalDetox",
+  "#MindTraining",
+  "#Wellness",
+  "#Shorts"
+ ],
+ "tags": [
+  "morning routine",
+  "सुबह की आदत",
+  "digital detox",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "आँख खुलते ही आपका हाथ किधर जाता है?",
+   "shape": "sun"
+  },
+  {
+   "say": "फ़ोन उठाते ही, दूसरों की दुनिया आपके अंदर आ जाती है।",
+   "shape": "phone"
+  },
+  {
+   "say": "और दिन की शुरुआत भागदौड़ से होती है।",
+   "shape": "clock"
+  },
+  {
+   "say": "कल बस पहले दस मिनट फ़ोन मत छुइए।",
+   "shape": "lock"
+  },
+  {
+   "say": "पानी पीजिए, थोड़ा स्ट्रेच करिए।",
+   "shape": "wave"
+  },
+  {
+   "say": "तीन गहरी साँसें लीजिए।",
+   "shape": "breathe"
+  },
+  {
+   "say": "और जब हाथ फिर फ़ोन की ओर जाए, सोचिए कि",
+   "shape": "question"
+  }
+ ]
+}

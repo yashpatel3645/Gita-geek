@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Why unfinished tasks stay stuck in your head",
+ "thumb": [
+  "Can't stop",
+  "THINKING?"
+ ],
+ "description": "Your mind keeps open tasks on a loop. Here is how to close them.",
+ "hashtags": [
+  "#Psychology",
+  "#Focus",
+  "#Productivity",
+  "#Stress",
+  "#Shorts"
+ ],
+ "tags": [
+  "zeigarnik effect",
+  "to do list",
+  "focus",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "There's a reason one unfinished task keeps poking you.",
+   "shape": "question"
+  },
+  {
+   "say": "Your mind often holds on to what isn't done.",
+   "shape": "lock"
+  },
+  {
+   "say": "It's like too many tabs left open.",
+   "shape": "phone"
+  },
+  {
+   "say": "You don't have to finish them all tonight.",
+   "shape": "moon"
+  },
+  {
+   "say": "Just write down the very next step.",
+   "shape": "bulb"
+  },
+  {
+   "say": "A clear plan can quiet the reminder.",
+   "shape": "wave"
+  },
+  {
+   "say": "And if your head still feels full, it's because",
+   "shape": "brain"
+  }
+ ]
+}

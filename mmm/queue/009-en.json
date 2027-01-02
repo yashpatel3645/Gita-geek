@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "The two minute rule for building any habit",
+ "thumb": [
+  "Habit not",
+  "STICKING?"
+ ],
+ "description": "Make a new habit so small that saying no feels silly.",
+ "hashtags": [
+  "#Habits",
+  "#SelfImprovement",
+  "#Discipline",
+  "#Motivation",
+  "#Shorts"
+ ],
+ "tags": [
+  "atomic habits",
+  "build habits",
+  "discipline",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Most habits fail because they start too big.",
+   "shape": "burst"
+  },
+  {
+   "say": "An hour of exercise sounds hard on day one.",
+   "shape": "hourglass"
+  },
+  {
+   "say": "So shrink it to two minutes.",
+   "shape": "clock"
+  },
+  {
+   "say": "One stretch. One page. One glass of water.",
+   "shape": "bulb"
+  },
+  {
+   "say": "Do it at the same time, after something you already do.",
+   "shape": "loop"
+  },
+  {
+   "say": "Let it feel easy before you make it bigger.",
+   "shape": "stairs"
+  },
+  {
+   "say": "And when you want to quit, remember that",
+   "shape": "lock"
+  }
+ ]
+}

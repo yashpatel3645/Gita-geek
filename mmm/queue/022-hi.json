@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "मन शांत करने का 1 मिनट का योग",
+ "thumb": [
+  "मन",
+  "बेचैन है?"
+ ],
+ "description": "कुर्सी पर बैठे-बैठे करने वाला आसान अभ्यास।",
+ "hashtags": [
+  "#Yoga",
+  "#Pranayama",
+  "#Meditation",
+  "#MentalPeace",
+  "#Shorts"
+ ],
+ "tags": [
+  "yoga in Hindi",
+  "प्राणायाम",
+  "ध्यान",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "एक मिनट है? तो ये अभी करके देखिए।",
+   "shape": "clock"
+  },
+  {
+   "say": "कुर्सी पर सीधे, पर आराम से बैठिए।",
+   "shape": "stairs"
+  },
+  {
+   "say": "आँखें बंद करिए, और कंधे ढीले छोड़िए।",
+   "shape": "moon"
+  },
+  {
+   "say": "नाक से धीरे साँस अंदर लीजिए।",
+   "shape": "breathe"
+  },
+  {
+   "say": "और उससे भी धीरे बाहर छोड़िए।",
+   "shape": "breathe"
+  },
+  {
+   "say": "हर साँस के साथ, बस गिनती पर ध्यान रखिए।",
+   "shape": "wave"
+  },
+  {
+   "say": "और जब दिन फिर भारी लगे, तो याद रखिए कि",
+   "shape": "heart"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Calm down fast with a longer exhale",
+ "thumb": [
+  "Stressed?",
+  "BREATHE"
+ ],
+ "description": "A simple breathing pattern to try when stress hits.",
+ "hashtags": [
+  "#Breathing",
+  "#StressRelief",
+  "#Anxiety",
+  "#Yoga",
+  "#Shorts"
+ ],
+ "tags": [
+  "breathing exercise",
+  "calm down",
+  "pranayama",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "When stress hits, your breathing changes first.",
+   "shape": "wave"
+  },
+  {
+   "say": "It gets quick, shallow and high in your chest.",
+   "shape": "heart"
+  },
+  {
+   "say": "Your mind reads that as a sign of trouble.",
+   "shape": "warning"
+  },
+  {
+   "say": "So send the opposite message.",
+   "shape": "bulb"
+  },
+  {
+   "say": "Breathe in through your nose for four.",
+   "shape": "breathe"
+  },
+  {
+   "say": "Breathe out slowly for six, and repeat five times.",
+   "shape": "breathe"
+  },
+  {
+   "say": "Keep this for the next moment when",
+   "shape": "clock"
+  }
+ ]
+}

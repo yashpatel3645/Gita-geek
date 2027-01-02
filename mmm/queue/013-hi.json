@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "नींद नहीं आती? ये आज़माएँ",
+ "thumb": [
+  "नींद",
+  "गायब?"
+ ],
+ "description": "सोने से पहले मन को शांत करने का आसान तरीका।",
+ "hashtags": [
+  "#Sleep",
+  "#Relaxation",
+  "#MindTraining",
+  "#MentalPeace",
+  "#Shorts"
+ ],
+ "tags": [
+  "sleep tips",
+  "नींद कैसे लाएं",
+  "relaxation",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "शरीर बिस्तर पर है, पर दिमाग अभी भी काम पर।",
+   "shape": "moon"
+  },
+  {
+   "say": "ज़बरदस्ती सोने की कोशिश, नींद को और दूर करती है।",
+   "shape": "burst"
+  },
+  {
+   "say": "तो सोने से पहले स्क्रीन बंद करिए।",
+   "shape": "phone"
+  },
+  {
+   "say": "पैर की उँगलियों से शुरू करके, शरीर ढीला छोड़िए।",
+   "shape": "wave"
+  },
+  {
+   "say": "धीरे साँस लीजिए, और उससे धीरे छोड़िए।",
+   "shape": "breathe"
+  },
+  {
+   "say": "मन भटके, तो बस वापस साँस पर आइए।",
+   "shape": "loop"
+  },
+  {
+   "say": "और अगर आज रात भी आँख न लगे, तो याद रखिए कि",
+   "shape": "clock"
+  }
+ ]
+}

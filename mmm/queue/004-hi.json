@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "ओवरथिंकिंग कैसे रोकें?",
+ "thumb": [
+  "ज़्यादा",
+  "सोचते हो?"
+ ],
+ "description": "एक ही बात बार-बार सोचने की आदत को तोड़ने का आसान तरीका।",
+ "hashtags": [
+  "#Overthinking",
+  "#MentalPeace",
+  "#MindTraining",
+  "#HindiFacts",
+  "#Shorts"
+ ],
+ "tags": [
+  "overthinking",
+  "ओवरथिंकिंग",
+  "मन की शांति",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "आपका दिमाग एक ही बात को बार-बार घुमाता रहता है।",
+   "shape": "loop"
+  },
+  {
+   "say": "उसे लगता है कि ज़्यादा सोचने से हल मिलेगा।",
+   "shape": "brain"
+  },
+  {
+   "say": "पर अक्सर हल नहीं, सिर्फ़ थकान मिलती है।",
+   "shape": "hourglass"
+  },
+  {
+   "say": "तो कागज़ पर लिखिए: समस्या क्या है?",
+   "shape": "bulb"
+  },
+  {
+   "say": "फिर लिखिए, आज का एक छोटा कदम।",
+   "shape": "stairs"
+  },
+  {
+   "say": "जो आपके हाथ में नहीं, उसे जाने दीजिए।",
+   "shape": "wave"
+  },
+  {
+   "say": "और अगर बात फिर घूमने लगे, तो याद रखिए कि",
+   "shape": "question"
+  }
+ ]
+}

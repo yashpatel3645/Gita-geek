@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "One minute grounding for a racing mind",
+ "thumb": [
+  "Mind",
+  "RACING?"
+ ],
+ "description": "The 5 4 3 2 1 senses exercise to bring you back to now.",
+ "hashtags": [
+  "#Grounding",
+  "#Anxiety",
+  "#Mindfulness",
+  "#Calm",
+  "#Shorts"
+ ],
+ "tags": [
+  "grounding technique",
+  "5 4 3 2 1",
+  "panic",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "When your mind races, bring it back to the room.",
+   "shape": "burst"
+  },
+  {
+   "say": "Name five things you can see.",
+   "shape": "sun"
+  },
+  {
+   "say": "Four you can touch, and three you can hear.",
+   "shape": "wave"
+  },
+  {
+   "say": "Two you can smell, and one you can taste.",
+   "shape": "bell"
+  },
+  {
+   "say": "Go slowly. There's no test to pass.",
+   "shape": "breathe"
+  },
+  {
+   "say": "You're giving your attention somewhere safe to rest.",
+   "shape": "heart"
+  },
+  {
+   "say": "Save this for the moment when",
+   "shape": "warning"
+  }
+ ]
+}

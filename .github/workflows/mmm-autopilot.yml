@@ -1,0 +1,84 @@
+name: MMM Autopilot
+# Mind Muscle Meld only: 2 English and 1 Hindi a day. To stop it: Actions tab, MMM Autopilot, "...", Disable workflow.
+on:
+  schedule:
+    - cron: "41 12 * * *"
+      timezone: "Europe/London"
+    - cron: "19 13 * * *"  # backup
+      timezone: "Europe/London"
+    - cron: "41 14 * * *"
+      timezone: "Europe/London"
+    - cron: "19 15 * * *"  # backup
+      timezone: "Europe/London"
+    - cron: "41 18 * * *"
+      timezone: "Europe/London"
+    - cron: "19 19 * * *"  # backup
+      timezone: "Europe/London"
+  workflow_dispatch:
+    inputs:
+      mode: {description: "check (no public post) or post", type: choice, options: [check, post], default: check}
+permissions:
+  contents: write
+concurrency:
+  group: mmm-autopilot
+env:
+  YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+  YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+  MMM_YT_REFRESH_TOKEN: ${{ secrets.MMM_YT_REFRESH_TOKEN }}
+  MMM_IG_USER_ID: ${{ secrets.MMM_IG_USER_ID }}
+  MMM_IG_ACCESS_TOKEN: ${{ secrets.MMM_IG_ACCESS_TOKEN }}
+  MMM_FB_PAGE_ID: ${{ secrets.MMM_FB_PAGE_ID }}
+  MMM_FB_PAGE_TOKEN: ${{ secrets.MMM_FB_PAGE_TOKEN }}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Choose the next video
+        run: |
+          if [ "${{ inputs.mode }}" = check ]; then echo "SKIP=yes" >> "$GITHUB_ENV"; exit 0; fi
+          if [ "${{ github.event_name }}" = schedule ]; then
+            export TZ=Europe/London
+            if [ "$(date +%Y%m%d)" -lt 20270103 ]; then echo "SKIP=yes" >> "$GITHUB_ENV"; exit 0; fi
+            # never straight after another one, and never more than the slots reached today
+            last=$(git log -1 --format=%ct -- mmm/posted.txt)
+            now=$((10#$(date +%H%M))); due=0
+            [ $now -ge 1240 ] && due=1
+            [ $now -ge 1440 ] && due=2
+            [ $now -ge 1840 ] && due=3
+            made=$(git log --since="$(date -d 'today 00:00' +%s)" --format=%s -- mmm/posted.txt | grep -c '^MMM posting' || true)
+            if [ $(( $(date +%s) - last )) -lt 4500 ] || [ "$made" -ge "$due" ]; then echo "SKIP=yes" >> "$GITHUB_ENV"; exit 0; fi
+            unset TZ
+          fi
+          echo "EPISODE=$(python3 mmm/next.py)" >> "$GITHUB_ENV"
+      - if: env.SKIP != 'yes' || inputs.mode == 'check'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: env.SKIP != 'yes' || inputs.mode == 'check'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg libraqm0 libfribidi0 && pip install -r requirements.txt
+      - name: Check the accounts
+        if: inputs.mode == 'check'
+        run: python3 mmm/check.py
+      - name: Make the video
+        if: env.SKIP != 'yes'
+        run: |
+          mkdir -p out
+          if [ -f "mmm/ready/$EPISODE.mp4" ]; then cp "mmm/ready/$EPISODE.mp4" "out/$EPISODE.mp4"
+          else python mmm/make.py "mmm/queue/$EPISODE.json" || (sleep 65 && python mmm/make.py "mmm/queue/$EPISODE.json"); fi
+          python3 mmm/thumb.py "mmm/queue/$EPISODE.json" "out/$EPISODE.mp4"
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Record it first, so it can never be posted twice
+        if: env.SKIP != 'yes'
+        run: |
+          echo "$EPISODE" >> mmm/posted.txt
+          git -c user.name=mmm -c user.email=actions@users.noreply.github.com commit -qm "MMM posting $EPISODE" mmm/posted.txt
+          git pull -q --rebase && git push -q
+      - name: Post everywhere
+        if: env.SKIP != 'yes'
+        run: python3 mmm/upload.py "mmm/queue/$EPISODE.json" "out/$EPISODE.mp4"

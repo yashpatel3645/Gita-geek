@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Feeling low on energy? Check these three",
+ "thumb": [
+  "Always",
+  "TIRED?"
+ ],
+ "description": "Three simple basics to check before blaming yourself.",
+ "hashtags": [
+  "#Energy",
+  "#Wellness",
+  "#HealthyHabits",
+  "#SelfCare",
+  "#Shorts"
+ ],
+ "tags": [
+  "energy",
+  "healthy habits",
+  "self care",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Tired, foggy and blaming yourself for being lazy?",
+   "shape": "hourglass"
+  },
+  {
+   "say": "Check three simple things first.",
+   "shape": "bulb"
+  },
+  {
+   "say": "Have you had water today?",
+   "shape": "wave"
+  },
+  {
+   "say": "Have you been outside in daylight?",
+   "shape": "sun"
+  },
+  {
+   "say": "Did you give yourself enough time to sleep?",
+   "shape": "moon"
+  },
+  {
+   "say": "If tiredness keeps going, speak to a doctor.",
+   "shape": "heart"
+  },
+  {
+   "say": "And before you call yourself lazy, ask why",
+   "shape": "question"
+  }
+ ]
+}

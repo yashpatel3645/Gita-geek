@@ -1,0 +1,60 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "The 5 second trick when you feel lazy",
+ "thumb": [
+  "Feeling",
+  "LAZY?"
+ ],
+ "description": "A tiny countdown that helps you start before your mind argues.",
+ "hashtags": [
+  "#Motivation",
+  "#Procrastination",
+  "#Productivity",
+  "#Mindset",
+  "#Shorts"
+ ],
+ "tags": [
+  "procrastination",
+  "stop being lazy",
+  "motivation",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "brain facts",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "Your brain is great at talking you out of things.",
+   "shape": "brain"
+  },
+  {
+   "say": "Give it ten seconds, and it finds an excuse.",
+   "shape": "clock"
+  },
+  {
+   "say": "So count backwards: five, four, three, two, one.",
+   "shape": "hourglass"
+  },
+  {
+   "say": "Then move before you finish thinking.",
+   "shape": "stairs"
+  },
+  {
+   "say": "Don't promise an hour. Promise two minutes.",
+   "shape": "bulb"
+  },
+  {
+   "say": "Starting is the hard part. Moving is easier.",
+   "shape": "wave"
+  },
+  {
+   "say": "So the next time you feel stuck, remember that",
+   "shape": "loop"
+  }
+ ]
+}

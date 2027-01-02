@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "खुद से कैसे बात करते हैं आप?",
+ "thumb": [
+  "खुद को",
+  "कोसते हो?"
+ ],
+ "description": "अपने आप से नरमी से बात करना क्यों ज़रूरी है।",
+ "hashtags": [
+  "#SelfLove",
+  "#PositiveMindset",
+  "#MentalWellness",
+  "#Motivation",
+  "#Shorts"
+ ],
+ "tags": [
+  "self talk",
+  "आत्मविश्वास",
+  "self love",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "गलती होने पर आप खुद से क्या कहते हैं?",
+   "shape": "question"
+  },
+  {
+   "say": "अक्सर हम अपने लिए सबसे सख्त होते हैं।",
+   "shape": "warning"
+  },
+  {
+   "say": "वही बात, क्या आप अपने दोस्त से कहेंगे?",
+   "shape": "heart"
+  },
+  {
+   "say": "अगर नहीं, तो खुद से भी मत कहिए।",
+   "shape": "lock"
+  },
+  {
+   "say": "कहिए, गलती हुई है, पर मैं सीख सकता हूँ।",
+   "shape": "bulb"
+  },
+  {
+   "say": "धीरे-धीरे आपकी भीतर की आवाज़ बदलेगी।",
+   "shape": "sun"
+  },
+  {
+   "say": "और अगली गलती पर, सबसे पहले याद रखिए कि",
+   "shape": "loop"
+  }
+ ]
+}

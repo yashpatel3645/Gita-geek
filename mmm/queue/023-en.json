@@ -1,0 +1,59 @@
+{
+ "lang": "en",
+ "voice": "Kore",
+ "title": "Why you forget why you walked into a room",
+ "thumb": [
+  "Why am I",
+  "HERE?"
+ ],
+ "description": "The doorway moment almost everyone knows.",
+ "hashtags": [
+  "#BrainFacts",
+  "#Psychology",
+  "#Memory",
+  "#DidYouKnow",
+  "#Shorts"
+ ],
+ "tags": [
+  "doorway effect",
+  "memory",
+  "brain facts",
+  "Mind Muscle Meld",
+  "psychology",
+  "mind tricks",
+  "mental wellness",
+  "mindfulness",
+  "self improvement",
+  "psychology facts"
+ ],
+ "lines": [
+  {
+   "say": "You walk into a room, and your mind goes blank.",
+   "shape": "question"
+  },
+  {
+   "say": "It's a very common brain moment.",
+   "shape": "brain"
+  },
+  {
+   "say": "A new space can shift your attention.",
+   "shape": "lock"
+  },
+  {
+   "say": "The old thought gets pushed to the side.",
+   "shape": "wave"
+  },
+  {
+   "say": "Before you get up, say your goal out loud.",
+   "shape": "bell"
+  },
+  {
+   "say": "Fetch the charger. Simple.",
+   "shape": "bulb"
+  },
+  {
+   "say": "And if you still forget, just walk back and remember why",
+   "shape": "loop"
+  }
+ ]
+}

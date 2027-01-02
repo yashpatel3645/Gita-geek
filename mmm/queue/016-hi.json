@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "पढ़ाई में ध्यान कैसे लगाएँ?",
+ "thumb": [
+  "ध्यान नहीं",
+  "लगता?"
+ ],
+ "description": "25 मिनट का आसान तरीका, पढ़ाई और काम के लिए।",
+ "hashtags": [
+  "#StudyTips",
+  "#Focus",
+  "#ExamPreparation",
+  "#StudyMotivation",
+  "#Shorts"
+ ],
+ "tags": [
+  "study tips",
+  "पढ़ाई में ध्यान",
+  "pomodoro",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "किताब खोली, और मन कहीं और चला गया?",
+   "shape": "question"
+  },
+  {
+   "say": "घंटों बैठने का लक्ष्य, दिमाग को भारी लगता है।",
+   "shape": "hourglass"
+  },
+  {
+   "say": "तो सिर्फ़ पच्चीस मिनट का टाइमर लगाइए।",
+   "shape": "clock"
+  },
+  {
+   "say": "फ़ोन को दूसरे कमरे में रखिए।",
+   "shape": "lock"
+  },
+  {
+   "say": "एक समय पर, सिर्फ़ एक काम करिए।",
+   "shape": "bulb"
+  },
+  {
+   "say": "फिर पाँच मिनट का आराम लीजिए।",
+   "shape": "wave"
+  },
+  {
+   "say": "और जब मन फिर भागे, तो याद करिए कि",
+   "shape": "brain"
+  }
+ ]
+}

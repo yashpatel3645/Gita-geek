@@ -1,0 +1,60 @@
+{
+ "lang": "hi",
+ "voice": "Kore",
+ "title": "गुस्सा आए तो 10 सेकंड रुकिए",
+ "thumb": [
+  "गुस्सा",
+  "आ गया?"
+ ],
+ "description": "गुस्से में तुरंत जवाब देने से पहले ये छोटा अभ्यास करें।",
+ "hashtags": [
+  "#AngerManagement",
+  "#SelfControl",
+  "#MindTraining",
+  "#Motivation",
+  "#Shorts"
+ ],
+ "tags": [
+  "anger control",
+  "गुस्सा कैसे रोकें",
+  "self control",
+  "Mind Muscle Meld",
+  "psychology in Hindi",
+  "mind training",
+  "brain facts Hindi",
+  "self improvement Hindi",
+  "मनोविज्ञान",
+  "दिमाग",
+  "माइंड ट्रेनिंग"
+ ],
+ "lines": [
+  {
+   "say": "गुस्से में दिमाग तुरंत जवाब देना चाहता है।",
+   "shape": "burst"
+  },
+  {
+   "say": "उसी पल बोली गई बात, बाद में चुभती है।",
+   "shape": "heart"
+  },
+  {
+   "say": "इसलिए कुछ भी कहने से पहले रुकिए।",
+   "shape": "lock"
+  },
+  {
+   "say": "धीरे-धीरे दस तक गिनिए।",
+   "shape": "clock"
+  },
+  {
+   "say": "लंबी साँस छोड़िए, और कंधे ढीले करिए।",
+   "shape": "breathe"
+  },
+  {
+   "say": "फिर सोचिए, मुझे जीतना है, या बात सुलझानी है?",
+   "shape": "bulb"
+  },
+  {
+   "say": "क्योंकि अगली बार जब खून खौले, तो",
+   "shape": "warning"
+  }
+ ]
+}
