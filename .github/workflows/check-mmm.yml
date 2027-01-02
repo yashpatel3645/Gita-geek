@@ -1,0 +1,18 @@
+name: Check Mind Muscle Meld keys
+on:
+  push:
+    branches: [claude/check-mmm]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 check_mmm.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          MMM_YT_REFRESH_TOKEN: ${{ secrets.MMM_YT_REFRESH_TOKEN }}
