@@ -1,7 +1,7 @@
 """Make one Gita Geek short: python make.py content/day01.json"""
 import base64, io, json, math, os, subprocess, sys, time, urllib.error, urllib.request, wave
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 W, H, F, SR = 1080, 1920, 24, 48000
 ep = json.load(open(sys.argv[1], encoding="utf-8"))
@@ -210,6 +210,71 @@ def card(text, size, gold):
     return im
 
 
+def card_lit(text, size, lit):
+    """Like card(), with word number `lit` glowing gold."""
+    f = font(size)
+    rows = []
+    for part in text.split("\n"):
+        row = []
+        for word in part.split():
+            if row and f.getlength(" ".join(row + [word])) > 960:
+                rows.append(row)
+                row = []
+            row.append(word)
+        rows.append(row)
+    lh = int(size * 1.55)
+    im = Image.new("RGBA", (W, lh * len(rows) + 60))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((30, 0, W - 30, im.height), 32, fill=(8, 5, 10, 150))
+    n, space = 0, f.getlength(" ")
+    for i, row in enumerate(rows):
+        x = (W - sum(f.getlength(w) for w in row) - space * (len(row) - 1)) / 2
+        for word in row:
+            d.text((x, 30 + lh * i + lh / 2), word, font=f, anchor="lm",
+                   fill=(255, 196, 40) if n == lit else (255, 250, 240), stroke_width=3 if n == lit else 2,
+                   stroke_fill=(90, 35, 0) if n == lit else (0, 0, 0))
+            x += f.getlength(word) + space
+            n += 1
+    return im
+
+
+def lit_card(i, age):
+    """The card for line i with the word being spoken lit (timed by word length)."""
+    line = ep["lines"][i]
+    if line["show"] != line["say"]:
+        return cards[i]
+    words = line["show"].split()
+    ends = np.cumsum([len(w) + 2 for w in words], dtype=float)
+    a, b = spans[i]
+    k = min(int(np.searchsorted(ends / ends[-1] * (b - a - .18), age, side="right")), len(words) - 1)
+    if (i, k) not in lit_cache:
+        lit_cache[(i, k)] = card_lit(line["show"], 66, k)
+    return lit_cache[(i, k)]
+
+
+lit_cache = {}
+
+# golden dust floating up over the pictures
+_rng = np.random.default_rng(3)
+MOTES = 130
+mx, my = _rng.uniform(0, W, MOTES), _rng.uniform(0, H, MOTES)
+mr, mv = _rng.uniform(1.5, 6.5, MOTES), _rng.uniform(25, 95, MOTES)
+mp = _rng.uniform(0, 6.283, MOTES)
+
+
+def golden(im, now):
+    sharp = Image.new("RGB", (W, H))
+    d = ImageDraw.Draw(sharp)
+    for x0, y0, r, v, ph in zip(mx, my, mr, mv, mp):
+        x = x0 + 34 * math.sin(now * .8 + ph)
+        y = (y0 - v * now) % H
+        k = .65 + .35 * math.sin(now * 2.2 + ph)
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(int(255 * k), int(200 * k), int(85 * k)))
+    glow = sharp.resize((W // 8, H // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(2.5)).resize((W, H), Image.BILINEAR)
+    light = ImageChops.add(sharp, ImageChops.add(glow, ImageChops.add(glow, glow)))
+    return ImageChops.add(im.convert("RGB"), light).convert("RGBA")
+
+
 def big(text, size, colour):
     while font(size).getlength(text) > 1000:
         size -= 4
@@ -271,13 +336,14 @@ for n in range(int(T * F)):
         im = Image.blend(scene(i - 1, now), im, .5 + (now - a) / FADE)
     elif i < len(spans) - 1 and b - now < FADE / 2:
         im = Image.blend(im, scene(i + 1, now), .5 - (b - now) / FADE)
+    im = golden(im, now)
     if i == 0:
         paste(im, hook[0], 1200, 1)
         paste(im, hook[1], 1425, 1)
         paste(im, hook[2], 1640, now - b / 2)
     else:
         paste(im, brand, 140, 1)
-        paste(im, cards[i], 1400, now - a)
+        paste(im, lit_card(i, now - a), 1400, now - a)
     if now < .8:  # open on the cover picture, then fade softly into the video
         im = Image.blend(thumb, im, max(now - .5, 0) / .3)
     ImageDraw.Draw(im).rectangle((0, H - 14, W * now / T, H), fill=(255, 200, 40))

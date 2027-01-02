@@ -1,0 +1,24 @@
+name: Gita effects sample
+# Video only, nothing is posted.
+on:
+  push:
+    branches: [claude/gita-fx]
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg libraqm0 libfribidi0 && pip install -r requirements.txt
+      - run: python make.py content/day28.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: |
+          mkdir /tmp/p && cp out/video.mp4 /tmp/p/day28.mp4 && cd /tmp/p
+          git init -q && git checkout -q -b gita-fx-preview && git add . && git -c user.name=gita-geek -c user.email=actions@users.noreply.github.com commit -qm sample
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gita-fx-preview
